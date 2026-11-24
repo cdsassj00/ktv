@@ -1,0 +1,1400 @@
+{
+  "id": "2026-11-24-cabinet-4zRuDB",
+  "type": "cabinet",
+  "title": "제50회 국무회의",
+  "date": "2026-11-24",
+  "summary": {
+    "oneLine": "UN 전자정부 평가 세계 1위 달성을 보고받고, 아세안·에이펙 순방 성과 및 후속조치, 2027년 경제정책 방향, 수능·국가자격시험 부정행위 종합대책을 논의한 국무회의",
+    "overview": "행정안전부 장관은 UN 전자정부 평가에서 12년 만에 대한민국이 194개국 중 세계 1위를 탈환했다고 보고하며, AI 국민비서·정부24·모바일 신분증 등 AI 기반 공공서비스 확산이 주요 비결이라고 설명했다. 정부는 향후 국민이 신청하지 않아도 혜택을 제공하는 '세계 최고의 AI 민주정부' 구현을 목표로 제시했다.\n\n대통령은 아세안 및 에이펙 정상회의 참석을 위해 출국하며 한아세안 AI 동맹 이니셔티브, 한아세안 문화창조산업 이니셔티브를 새롭게 제안했고, 외교부·산업통상부·과학기술정보통신부는 한중 FTA 개선협상 실질 타결, 한중 수교 35주년 계기 협력 강화, 아세안 AI 생태계 조성 사업 등 순방 성과와 후속조치를 보고했다. 기획재정부 장관은 2027년 경제정책 방향으로 '모두의 성장'을 목표로 민생 안정·성장동력 확충·글로벌 경쟁력 강화를 추진하겠다고 밝혔으며, 수출 1조 달러 돌파와 잠재성장률 반등 전망, AI 확산에 따른 생산성 개선 효과를 논의했다.\n\n회의의 핵심 안건은 수능 및 국가자격시험에서의 AI·스마트기기 악용 부정행위 대책이었다. 대통령은 이를 공정성과 사회질서를 훼손하는 중대 범죄로 규정하고 국가 시험 제도의 전면 개편, 범정부 합동조사, 처벌·제재 수위의 획기적 강화를 지시했다. 교육부와 고용노동부는 대학별고사·내신·국가자격시험 전반에 대한 탐지장비 확대, 신고센터 일원화, 응시제한 강화(3년→10년), 형사처벌 상향(징역 2년→5년) 등 세부 대책을 보고했으며, 대통령은 교육부·노동부 외 각 부처가 운영하는 800여 개 자격·채용시험 현황을 점검하고 통합 대응체계 마련을 주문했다.\n\n이 밖에 국토교통부와는 수도권 주택공급 시차 및 미분양 매입약정 정책을, 공정거래위원회와는 국고채 담합 과징금 등 최근 성과를, 금융위원회와는 자본시장 개혁 TF 가속화를, 산업통상부와는 수출 1조 달러 성과 및 중소기업 수출 확대를 각각 점검했다. 보건복지부는 '희망 2027 나눔 캠페인' 동참을 요청했고, 국무조정실은 배달 수수료, 지역화폐, 주가 변동성 등 국민 의견을 소개하며 관계 부처의 후속 검토를 지시받았다."
+  },
+  "agenda": [
+    {
+      "title": "UN 전자정부 평가 세계 1위 달성 및 AI 민주정부 추진계획",
+      "summary": "행정안전부 장관이 12년 만의 UN 전자정부 평가 세계 1위 달성 비결과 향후 AI 민주정부 구현 계획을 보고",
+      "timestamp": 51
+    },
+    {
+      "title": "2027년 경제정책 방향",
+      "summary": "기획재정부 장관이 '모두의 성장'을 목표로 한 2027년 경제정책 방향 주요 골자를 보고",
+      "timestamp": 2707
+    },
+    {
+      "title": "희망 2027 나눔 캠페인",
+      "summary": "보건복지부 장관이 12.1~1.31 나눔 캠페인 참여 협조를 요청",
+      "timestamp": 4432
+    },
+    {
+      "title": "아세안·에이펙 정상회의 참석 성과 및 후속조치",
+      "summary": "외교부·산업통상부·과학기술정보통신부 장관이 순방 성과 및 후속 협력 계획을 보고",
+      "timestamp": 2159
+    },
+    {
+      "title": "대학별고사·내신·국가자격시험 공정성 확보 방안",
+      "summary": "교육부·고용노동부가 AI·스마트기기 악용 부정행위 대응 종합대책을 보고",
+      "timestamp": 3071
+    },
+    {
+      "title": "국민 의견 소통",
+      "summary": "국무조정실장이 실시간 국민 의견을 소개하고 관련 부처가 답변",
+      "timestamp": 4946
+    }
+  ],
+  "exchanges": [
+    {
+      "id": "ex-01",
+      "topic": "사이비 종교 단체 해산 절차 소관 확인",
+      "turns": [
+        {
+          "speakerId": "president",
+          "kind": "질문",
+          "summary": "사이비 종교 단체 해산 절차가 법무부 소관인지 확인",
+          "quote": "혹시 이게 법무부 소관이죠?",
+          "timestamp": 1278,
+          "inReplyTo": null
+        },
+        {
+          "speakerId": "moj-minister",
+          "kind": "답변",
+          "summary": "법무부 소관임을 확인",
+          "quote": "문채부 소관입니다.",
+          "timestamp": 1297,
+          "inReplyTo": 0
+        },
+        {
+          "speakerId": "president",
+          "kind": "지시",
+          "summary": "그간 검토한 해산 조치 현황과 향후 계획을 별도 보고할 것을 지시",
+          "quote": "최근까지 온갖 범죄 행위들이 또 조직 자체를 활용한 불법 범죄 행위들이 드러나고 있기 때문에 실효적인 조치를 현실적으로 검토할 때가 된 거 같습니다.",
+          "timestamp": 1319,
+          "inReplyTo": 1
+        }
+      ]
+    },
+    {
+      "id": "ex-02",
+      "topic": "강원도 석탄 소실 의혹",
+      "turns": [
+        {
+          "speakerId": "president",
+          "kind": "질문",
+          "summary": "강원도 석탄 50만 톤 소실 보도에 대해 확인 요청",
+          "quote": "제가 보도에서 본 건데 석탄이 한 뭐 50만 톤인가 사라졌다는 보도가 있었잖아요.",
+          "timestamp": 1368,
+          "inReplyTo": null
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "소실된 석탄이 산에 쌓여있다는 별도 보도와의 연관성 지적",
+          "quote": "한참 있다가 얼마 전에 어디 산에 갔더니 폐석인 줄 알았는데 보니까 아주 품질 좋은 석탄이더라.",
+          "timestamp": 1392,
+          "inReplyTo": 0
+        },
+        {
+          "speakerId": "president",
+          "kind": "지시",
+          "summary": "연관성을 조사하고 필요시 경찰 수사 의뢰할 것을 지시",
+          "quote": "조사하고 필요하면 수사도 해 봐야 되겠죠?",
+          "timestamp": 1420,
+          "inReplyTo": 1
+        }
+      ]
+    },
+    {
+      "id": "ex-03",
+      "topic": "공정거래위원회 담합 단속 성과 평가",
+      "turns": [
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "공정위가 사상 최고 실적을 내고 있다고 평가",
+          "quote": "공정위원회는 요새 정말 사상 최고의 실적을 보이고 있는 거 같아요.",
+          "timestamp": 1430,
+          "inReplyTo": null
+        },
+        {
+          "speakerId": "ftc-chairman",
+          "kind": "답변",
+          "summary": "열심히 업무 추진 중임을 보고",
+          "quote": "아 예. 열심히 하고 있습니다.",
+          "timestamp": 1438,
+          "inReplyTo": 0
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "10수년 간의 국고채 담합 적발을 큰 성과로 평가",
+          "quote": "국고체 담합 단속을 했다는데 이게 10수년 동안 국고체 담합을 한 거를 사실은 뻔히 알면서 보고 방치했던 거 아닌가 하는 의심이 들 정도인데 어쨌든 너무 큰 일 하셨어요.",
+          "timestamp": 1440,
+          "inReplyTo": 1
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "담합 피해 규모가 50조 이상이며 과징금 규모의 타당성 설명 필요",
+          "quote": "담 금액이 6조 3,000원. 어 다만 금액은 한 어 금액이 엄청나게 규모가 있는데 상당히 큽니다. 50조 이상",
+          "timestamp": 1452,
+          "inReplyTo": 2
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "공정거래 집행이 단기간 내 많은 성과를 낸 것으로 평가",
+          "quote": "제가 보기 공정 거래 생긴 일례로 가장 단기간에 가장 많은 성과를 낸 거 아닌가 싶은데",
+          "timestamp": 1471,
+          "inReplyTo": 3
+        },
+        {
+          "speakerId": "ftc-chairman",
+          "kind": "답변",
+          "summary": "경제 규모 확대에 따른 당연한 결과일 수 있다고 설명",
+          "quote": "어 지금 뭐 현재 기록은 그런데 그게 어쩌면은 당연한 걸 수도 있습니다. 우리나라 경제 규모가 어 최근 많이 어 커졌기 때문에",
+          "timestamp": 1479,
+          "inReplyTo": 4
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "시장지배적 지위남용·담합·가격조작이 자본주의 시장에 치명적임을 강조",
+          "quote": "근데 이게 시장 지배적 지위 남용이나 또는 뭐 구체적으로 담합이나 아니면 가격 조작이나 이런 거는 사실은 심각한 자본주의 시장에서 치명적인데요.",
+          "timestamp": 1489,
+          "inReplyTo": 5
+        },
+        {
+          "speakerId": "ftc-chairman",
+          "kind": "답변",
+          "summary": "취임 1년 성과 통계 작성 필요성 인식",
+          "quote": "네. 저기 통계 같은 거 한번 만들어 보세요. 우리가 취임한지 업무 시작한지 한 1년 남짓됐을 텐데.",
+          "timestamp": 1517,
+          "inReplyTo": 6
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "현재 과징금 집행 규모가 과거 대비 정상 수준이며 언론 비판은 타당하지 않음",
+          "quote": "어떻게 보면은 이게 그 정상적인 과징금 규모라고 볼 수 있습니다.",
+          "timestamp": 1534,
+          "inReplyTo": 7
+        },
+        {
+          "speakerId": "ftc-chairman",
+          "kind": "답변",
+          "summary": "현재 과징금이 선진국 표준 수준에 근접함을 설명",
+          "quote": "예 실제로 선진국 표준 수준에 가깝습니다. 지금 부과하는 것입니다.",
+          "timestamp": 1583,
+          "inReplyTo": 8
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "직원 격려 및 포상 확대 지시",
+          "quote": "너무 잘하고 계시고 통계 같은 거 한번 만들어서 한번 보여 주시면 좋겠고 우리 그 직원들 고생 많이 하고 있을 텐데 호상도 좀 많이 해 주고 그러세요.",
+          "timestamp": 1602,
+          "inReplyTo": 9
+        },
+        {
+          "speakerId": "ftc-chairman",
+          "kind": "답변",
+          "summary": "포상 예산이 충분함을 확인",
+          "quote": "예. 그렇게 해도 수상 예산이 충분히 있을 테니까요.",
+          "timestamp": 1626,
+          "inReplyTo": 10
+        }
+      ]
+    },
+    {
+      "id": "ex-04",
+      "topic": "금융위원회 자본시장 개혁 TF 점검",
+      "turns": [
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "국제 수준 추종을 넘어 세계 선도 제도 개발 필요성 강조",
+          "quote": "우리가 다른 나라에 그 부족하지 않다라는 정도가 아니라 우리가 세계에서 가장 앞서 나가는 제도들을 만들어 내야 되거든요.",
+          "timestamp": 1636,
+          "inReplyTo": null
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "한국이 추격국가에서 선도국가로 위상 변화 중임을 언급",
+          "quote": "이때까지 이제 추격하는 나라 있다면 이제 선도하는 나라로 우리가 위상을 바꾸고 있고",
+          "timestamp": 1652,
+          "inReplyTo": 0
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "타국의 좋은 제도 도입이 충분한지 의문 제기",
+          "quote": "다른 나라에서 잘 운영되고 있는 좋은 제도를 전부 다 우리가 다 도입하고 있는지에는 아직은 의문이에요.",
+          "timestamp": 1665,
+          "inReplyTo": 1
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "주식시장이 주주 중심으로 재편되어야 하며 대주주 경영권 남용 문제 지적",
+          "quote": "주식 시장이 주주 중심으로 재편돼야 된다는게 제 생각입니다.",
+          "timestamp": 1687,
+          "inReplyTo": 2
+        },
+        {
+          "speakerId": "president",
+          "kind": "지시",
+          "summary": "자본시장 개혁 TF의 강도와 속도를 높일 것을 지시",
+          "quote": "강도와 속도를 좀 올려 주시길 바라고요.",
+          "timestamp": 1716,
+          "inReplyTo": 3
+        },
+        {
+          "speakerId": "fsc-chairman",
+          "kind": "답변",
+          "summary": "부처 칸막이 없이 민간 참여를 확대해 대대적으로 개혁을 추진하겠다고 답변",
+          "quote": "네. 그 자본시장 개혁 TF 그런 부분도 속도 내서 말씀하신 대로 큰 돌 작은 돌 가리지 않고 확실히 하고 그다음에 부처 한마귀도 없애고 민간 참여자도 확실히 집어넣어서 한번 대대적으로 한번 살펴보겠습니다.",
+          "timestamp": 1718,
+          "inReplyTo": 4
+        },
+        {
+          "speakerId": "president",
+          "kind": "지시",
+          "summary": "TF 책임자로 민간의 뛰어난 인물 영입 및 속도 가속 요청",
+          "quote": "책임자를 가급적이면 민간의 그 좀 뛰어난 분으로 좀 영입을 하든지 해서요.",
+          "timestamp": 1738,
+          "inReplyTo": 5
+        },
+        {
+          "speakerId": "fsc-chairman",
+          "kind": "답변",
+          "summary": "속도 개선을 위해 조속히 조치하겠다고 답변",
+          "quote": "예. 좀 챙겨 봐 주십시오. 좀 빨리 해야 될 것 같아.",
+          "timestamp": 1759,
+          "inReplyTo": 6
+        }
+      ]
+    },
+    {
+      "id": "ex-05",
+      "topic": "수도권 주택공급 및 미분양 매입약정 정책",
+      "turns": [
+        {
+          "speakerId": "president",
+          "kind": "질문",
+          "summary": "수도권 주택 공급 시차 문제에 대해 질문",
+          "quote": "전체적으로 수도권의 주택 공급 문제에 대해서는 어 지금 몇 년 동안 허가가 많이 줄어들어서 지금 시차가 발생하잖아요.",
+          "timestamp": 1797,
+          "inReplyTo": null
+        },
+        {
+          "speakerId": "molit-minister",
+          "kind": "답변",
+          "summary": "수도권 공급 시차 발생을 인정",
+          "quote": "예 맞습니다.",
+          "timestamp": 1804,
+          "inReplyTo": 0
+        },
+        {
+          "speakerId": "president",
+          "kind": "질문",
+          "summary": "인허가 감소와 최근 인허가 증가 추세에 대해 질문",
+          "quote": "22년부터 인허가가 많이 줄었다는 거잖아요. 근데 올해부터 어쨌든 동력을 해 가지고 인허가가 좀 늘어나고 있지 않습니까?",
+          "timestamp": 1805,
+          "inReplyTo": 1
+        },
+        {
+          "speakerId": "unknown",
+          "kind": "답변",
+          "summary": "인허가 감소에서 공급 감소까지 3~4년 시차가 존재한다고 설명",
+          "quote": "간극 사이에 이제 공급이 현실 공급이 줄어든게 문젠데",
+          "timestamp": 1823,
+          "inReplyTo": 2
+        },
+        {
+          "speakerId": "president",
+          "kind": "질문",
+          "summary": "정부의 임대용 주택 매입 약속 이행 현황 질의",
+          "quote": "임대용 주택을 지으면 LH나 뭐떤 정부영력에서 사 주기로 했잖아요. 그런데 이게 지금 현실적으로 잘 진행되고 있는지가 일단은 좀 궁금하고",
+          "timestamp": 1858,
+          "inReplyTo": 3
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "건설사 불확실성 해소를 위해 정부가 가격을 사전 확정해 매입을 약속해야 한다는 의견",
+          "quote": "제가 매입을 미리 확약을 해 주자. 일정 가격으로 사 줄테니까 지어라.",
+          "timestamp": 1930,
+          "inReplyTo": 4
+        },
+        {
+          "speakerId": "president",
+          "kind": "질문",
+          "summary": "미분양 매입약정 정책 추진 현황 질의",
+          "quote": "근데 이걸 해야 되는데 이게 지금 진책이 얼마나 되는지 어떻게 돼가고 있어요?",
+          "timestamp": 1931,
+          "inReplyTo": 5
+        },
+        {
+          "speakerId": "molit-minister",
+          "kind": "답변",
+          "summary": "착공하지 않은 택지 약 21만9천 호 중 분양리스크로 착공 지연된 3만8천 호 현황 설명",
+          "quote": "인허가를 받고도 착공을 안 한 코 호스가 한 21만9,000원 정도 지금 추정을 하고 있고요",
+          "timestamp": 1956,
+          "inReplyTo": 6
+        },
+        {
+          "speakerId": "molit-minister",
+          "kind": "답변",
+          "summary": "LH 매입약정으로 분양리스크·PF대출 애로를 해소해 조기 착공을 유도할 계획",
+          "quote": "미분양 주택에 대서는 LH에서 협의를 해 갖고 매입 학약을 약정을 하고 그 약정을 가지고 PF에 대한 어려움도 좀 해소를 하면은 조기에 착공이 가능할 것으로 보고요.",
+          "timestamp": 2000,
+          "inReplyTo": 7
+        },
+        {
+          "speakerId": "molit-minister",
+          "kind": "발언",
+          "summary": "구체 내용은 내일 모레 정례 브리핑에서 설명 예정",
+          "quote": "지금 그 사항에 대해서는 내일 모레 총실과 함께하는 정래 브리핑에서 좀 자세하게 좀",
+          "timestamp": 2029,
+          "inReplyTo": 8
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "부동산 조정 전망 속 건설사 불안감 해소가 핵심이라는 의견",
+          "quote": "분양이 잘 될까 나중에이 다 지은 다음에... 그런 불안감이 있을 것 같은데 그거를 어쨌든 해소해 주는게 핵심인 거 같아.",
+          "timestamp": 2033,
+          "inReplyTo": 9
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "정부 매입약정에 대한 불신을 해소하려면 사전 가격 확정이 필요하다는 우려",
+          "quote": "A빔대를 우리가 대량으로 어 하기로 했잖아요. 근데 사람들은 안 믿죠.",
+          "timestamp": 2034,
+          "inReplyTo": 10
+        },
+        {
+          "speakerId": "molit-minister",
+          "kind": "답변",
+          "summary": "LH가 미분양율에 따라 85~89% 가격으로 매입하고 조기착공 인센티브 검토 중",
+          "quote": "최소한 85%에서 89% 사이에 그 가격에서 저희가 적정가로 매입을 하고요.",
+          "timestamp": 2034,
+          "inReplyTo": 11
+        },
+        {
+          "speakerId": "president",
+          "kind": "질문",
+          "summary": "현재 경매 폭증 현상에 대한 대응 질의",
+          "quote": "지금 경매가 엄청 폭증하고 있지 않습니까?",
+          "timestamp": 2098,
+          "inReplyTo": 12
+        },
+        {
+          "speakerId": "molit-minister",
+          "kind": "답변",
+          "summary": "LH는 경매 직접 참여는 안 하되 전세사기 관련 경매 주택은 매입 중",
+          "quote": "전월세 지금 그 사기 전세에 대한 문제 때문에 그 이제 경매에 나온 거는 저희가 LH 허그에서 지금 매입은 1분 하고 있습니다.",
+          "timestamp": 2117,
+          "inReplyTo": 13
+        },
+        {
+          "speakerId": "president",
+          "kind": "질문",
+          "summary": "허그의 경매 참여 여부 확인",
+          "quote": "아 허그에서는 경매에 참여를 해요.",
+          "timestamp": 2128,
+          "inReplyTo": 14
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "부동산 과열·급락 양측 모두 대비해야 한다는 의견",
+          "quote": "주부동산 이제 안정되는게 중요한데 지나치게 폭등하거나 지나치게 폭락하거나 이게 문제 아닙니까?",
+          "timestamp": 2135,
+          "inReplyTo": 15
+        },
+        {
+          "speakerId": "molit-minister",
+          "kind": "답변",
+          "summary": "일정 기준에 따라 경매 참여 등 대비하고 있음을 답변",
+          "quote": "일정선이 어떻게 될지 모르겠지만 어쨌든 그거에 대한 대비들도 하고 있겠죠.",
+          "timestamp": 2152,
+          "inReplyTo": 16
+        }
+      ]
+    },
+    {
+      "id": "ex-06",
+      "topic": "2027년 경제정책 방향 - 잠재성장률과 AI",
+      "turns": [
+        {
+          "speakerId": "president",
+          "kind": "질문",
+          "summary": "잠재성장률 3% 목표가 사실상 불가능한 수치가 아니냐고 질의",
+          "quote": "그 잠재 성장률 3%는 사실상 다 불가능하다고 본 숫자인데요.",
+          "timestamp": 2707,
+          "inReplyTo": null
+        },
+        {
+          "speakerId": "moef-minister",
+          "kind": "답변",
+          "summary": "AI·반도체 투자 등에 따른 생산성 효과가 아직 충분히 반영되지 않았으며 2029~2030년 2.5% 도달 전망",
+          "quote": "AI 확산이 기업 전반, 경제전재반 확산되면 추가적인 생산에서 더 기대할 수 있습니다.",
+          "timestamp": 2878,
+          "inReplyTo": 0
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "잠재성장률이 1%대에서 2%대 중반으로 올라갈 여지가 있다고 평가",
+          "quote": "원래는 이제 잠재 성장을 1%대 거의 진입을 한 거죠. 근데 현재로서는 2% 중반으로 올라갈 것 같다.",
+          "timestamp": 2888,
+          "inReplyTo": 1
+        },
+        {
+          "speakerId": "moef-minister",
+          "kind": "발언",
+          "summary": "미국을 제외한 선진국 대부분의 잠재성장률이 1% 미만이라고 설명",
+          "quote": "지금 미국을 제외한 대체적으로 선진국으로 분류되는 국가율의 성 잠재 성장률은 되게 1% 미만입니다.",
+          "timestamp": 2917,
+          "inReplyTo": 2
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "잠재성장률 개선의 3요소(인구·기술발전·투자) 중 AI 역할 증대를 강조",
+          "quote": "잠재 성장률을 개선하는 방법은 어쨌든 인구가 줄어들기 때문에 이건 매우 나쁜 요소고... 기술 발전... 그리고 투자",
+          "timestamp": 2951,
+          "inReplyTo": 3
+        },
+        {
+          "speakerId": "moef-minister",
+          "kind": "답변",
+          "summary": "AI 확산이 총요소생산성 향상으로 이어질 수 있다고 설명",
+          "quote": "AI가 확산이 되면 생산성이 늘고 그러면서 기술에 기화된 이제 총 요소 생산성이 올라가는 효과를 거둘 수 있습니다.",
+          "timestamp": 3010,
+          "inReplyTo": 4
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "AI를 제2의 빅뱅으로 평가하며 수능 사태로 국민이 AI의 영향력을 체감했다고 언급",
+          "quote": "어쨌든 이게 인공지능이라고 하는게 어제 어떤 분이 그러시던데 제2의 빅뱅이라고... 그 말이 맞는 거 같아요.",
+          "timestamp": 3044,
+          "inReplyTo": 5
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "AI 적응 속도가 국가 경쟁력을 좌우하며 메가프로젝트에 피지컬 AI가 포함됨을 언급",
+          "quote": "누가 더 빨리 적응 적응하느냐 국가 경쟁력이 결판이 나겠죠.",
+          "timestamp": 3032,
+          "inReplyTo": 6
+        },
+        {
+          "speakerId": "moef-minister",
+          "kind": "답변",
+          "summary": "3대 메가프로젝트에 피지컬 AI 등을 포함해 추진 중임을 설명",
+          "quote": "3대 메가 프로젝트에 보면은 피지컬 AI 이런 것도 저희들이 같이 추구하고 있습니다.",
+          "timestamp": 3040,
+          "inReplyTo": 7
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "산업부·중기부·교육부 등 전 부처가 AI에 대해 새로운 사고를 가져야 한다고 강조",
+          "quote": "산업부, 중소기업부, 교육부 할 것 없이 전부 인공지능에 대해서는 정말 새로운 생각을 좀 가져야 될 때가 아닌가 싶습니다.",
+          "timestamp": 3056,
+          "inReplyTo": 8
+        }
+      ]
+    },
+    {
+      "id": "ex-07",
+      "topic": "부처별 국가시험 운영 현황 점검",
+      "turns": [
+        {
+          "speakerId": "president",
+          "kind": "질문",
+          "summary": "국가 시험 제도가 교육부·노동부 외 다른 부처에도 많이 있는지 질문",
+          "quote": "그이 국가 시험 제도가 어쨌든 교육부하고 노동부에 집중되 있는 건 맞은데 다른 부처들에도 꽤 많지 않아요?",
+          "timestamp": 3759,
+          "inReplyTo": null
+        },
+        {
+          "speakerId": "moel-minister",
+          "kind": "답변",
+          "summary": "노동부 약 450개, 타 부처 포함 총 750여 개 자격·기술시험이 있다고 답변",
+          "quote": "노동부가 450여개 하고 있고 나머지는 부처에서 또 하고 있습니다.",
+          "timestamp": 3799,
+          "inReplyTo": 0
+        },
+        {
+          "speakerId": "osc-minister",
+          "kind": "발언",
+          "summary": "전 부처 자격시험이 832개 정도라고 보완 설명",
+          "quote": "지금 전부처에 걸쳐서 832개 정도가 있고요.",
+          "timestamp": 3807,
+          "inReplyTo": 1
+        },
+        {
+          "speakerId": "president",
+          "kind": "질문",
+          "summary": "교육부·노동부를 제외하고 각 부처가 독자 운영하는 시험이 무엇인지 재질문",
+          "quote": "교육부하고 노동부를 뺀 다른 부처들이 지금도 독자적으로 하고 있는 시험 제도들이 뭐 있어요?",
+          "timestamp": 3627,
+          "inReplyTo": 2
+        },
+        {
+          "speakerId": "unknown",
+          "kind": "답변",
+          "summary": "농림축산식품부는 수의사 시험 등 약 30개를 자체 운영",
+          "quote": "농림축산식품부 같은 경우에는 30개 정도 시험이 있는데요. 저희가 자체적으로 하는게 대표적인게 수의사 시험이 있습니다.",
+          "timestamp": 3642,
+          "inReplyTo": 3
+        },
+        {
+          "speakerId": "unknown",
+          "kind": "답변",
+          "summary": "중소벤처기업부는 경영지도사 자격증을 산업인력공단에 위탁 운영",
+          "quote": "저희는 경영지도사 자격증이 있는데요. 산업인력공단에 위탁해서",
+          "timestamp": 3665,
+          "inReplyTo": 3
+        },
+        {
+          "speakerId": "president",
+          "kind": "추가질문",
+          "summary": "위탁 제외하고 독자 운영 부처를 재확인",
+          "quote": "위탁한 거 말고 지금도 독자적으로 하고 있는게 있는 부처들은 어디 있어요?",
+          "timestamp": 3672,
+          "inReplyTo": 4
+        },
+        {
+          "speakerId": "unknown",
+          "kind": "답변",
+          "summary": "국토교통부는 공인중개사·감정평가사 등을 직접 관리하지 않는다고 설명",
+          "quote": "국토부선 공인중개사 감정평가사 등이 있는데요. 그것도 저희 근데 위탁은 하 저희가 직접 관리하는 건 아니고요.",
+          "timestamp": 3680,
+          "inReplyTo": 6
+        },
+        {
+          "speakerId": "unknown",
+          "kind": "답변",
+          "summary": "문체부 산하 영화진흥원 등 일부 기관이 직접 시험 운영",
+          "quote": "위탁하는 거 말고... 영화 진흥원이라든지 뭐 방송 콘텐츠 전파 진흥원이라든지 한국 광해 광업 공단이라든지 그다음에 데이터 산업 진흥원이라든지 이런 것들은 직접 하는 데가 있습니다.",
+          "timestamp": 3689,
+          "inReplyTo": 6
+        },
+        {
+          "speakerId": "unknown",
+          "kind": "답변",
+          "summary": "인사혁신처가 국가공무원 채용시험을 주관",
+          "quote": "어 저희 인사 혁신처에서 그 국가 공무원 채용과 관련돼서 지금 하고 있습니다.",
+          "timestamp": 3808,
+          "inReplyTo": 6
+        },
+        {
+          "speakerId": "unknown",
+          "kind": "답변",
+          "summary": "법무부가 변호사 시험을 주관",
+          "quote": "더불어서 법무부에서도 변호사 시험을 주관하고 있습니다.",
+          "timestamp": 3813,
+          "inReplyTo": 6
+        },
+        {
+          "speakerId": "unknown",
+          "kind": "답변",
+          "summary": "해양수산부가 해기사·도선사·수산질병관리사 시험을 운영",
+          "quote": "해수부에서도 해기사 도선사 수산 질병 관리사 이런 부분들 다 하고 있습니다.",
+          "timestamp": 3817,
+          "inReplyTo": 6
+        },
+        {
+          "speakerId": "unknown",
+          "kind": "답변",
+          "summary": "금융위원회가 공인회계사 시험을 주관",
+          "quote": "금융위원에서는 공인 회계사 있습니다.",
+          "timestamp": 3842,
+          "inReplyTo": 6
+        },
+        {
+          "speakerId": "unknown",
+          "kind": "답변",
+          "summary": "보건복지부가 국시원을 통해 26개 의료직종 시험을 관리",
+          "quote": "보건복지부도 보건 의료인 26개 직종에 대해서 국시원에서 직접 시험 관리하고 있습니다. 의사, 간호사, 한의사 등등.",
+          "timestamp": 3844,
+          "inReplyTo": 6
+        },
+        {
+          "speakerId": "unknown",
+          "kind": "답변",
+          "summary": "국방부가 장교 양성·군무원·예비군 지휘관 시험을 운영",
+          "quote": "국방부도 장교 양성 할 때 다 시험보고 군무원도 시험 보고 예비군 지위관도 시험 보고 그런 시험들은 있습니다.",
+          "timestamp": 3862,
+          "inReplyTo": 6
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "공정한 자격 선발을 위한 시험 제도가 무수히 많음을 재확인",
+          "quote": "어쨌든 공정하게 선발하기 위한 또 공정하게 자격을 주기 위한 시험 제도가 정말 무수히 많은 거네요.",
+          "timestamp": 3892,
+          "inReplyTo": 14
+        },
+        {
+          "speakerId": "president",
+          "kind": "질문",
+          "summary": "부처별 독자 시험에 대한 새로운 대안을 모두 점검하고 있는지 질문",
+          "quote": "독자적으로 계속하고 있는 부분에 대해서는 혹시 고유한 새로운 추가의 대안들이 있는지도 다 점검을 해야 될 거요. 그걸 다 받고 계신가요?",
+          "timestamp": 3902,
+          "inReplyTo": 15
+        },
+        {
+          "speakerId": "unknown",
+          "kind": "답변",
+          "summary": "각 부처별 현황 정리 중이며 당일 오후 2시 전체 대책회의 예정",
+          "quote": "지금 각 부처별로 지금 정리하고 있고요. 오늘 오후 2시에 전체 대책 회의가 또 따로 있습니다.",
+          "timestamp": 3903,
+          "inReplyTo": 16
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "부처별 분산 운영에 대응하는 통합 지원본부 설치 필요성 제기",
+          "quote": "각 부처가 독자적으로 하고 있는 것들도 많 많은데 일 통합적으로 좀 지원 본부를 만들든지 뭐 이런 걸 좀 해서 자 실시간으로 어쨌든 새로운 방법들에 대응하고 좀 그런 전문적인 조직이 필요하지 않을까 싶은데요.",
+          "timestamp": 4017,
+          "inReplyTo": 17
+        },
+        {
+          "speakerId": "unknown",
+          "kind": "답변",
+          "summary": "기술 지원은 과기정통부 중심으로 방안 정리 중이라고 답변",
+          "quote": "기술 지원 관련된 부분에서는 무조건 굉장히 많이 필요해서 지금 과기 정통부 중심으로 해서 방안들을 정리하고 있는 것들이 있는데",
+          "timestamp": 4024,
+          "inReplyTo": 18
+        },
+        {
+          "speakerId": "unknown",
+          "kind": "발언",
+          "summary": "필기시험이 AI에 취약해 주관식·실기 확대 등 각국이 고민 중이라고 설명",
+          "quote": "대부분 필기 형태의 사지선다일 때는 굉장히 AI에 취약한 상황이고... 여러 방향들을 다 전 세계가 고민하고 있는 거 같은데",
+          "timestamp": 4040,
+          "inReplyTo": 19
+        },
+        {
+          "speakerId": "unknown",
+          "kind": "답변",
+          "summary": "주관식도 AI 탐지가 쉽지 않아 단답형·문장형 AI 탐지방식을 검토 중",
+          "quote": "주관식도 큰이 너무 쉽지 않아요.",
+          "timestamp": 4066,
+          "inReplyTo": 20
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "학교 CCTV 도입 등 사회적 합의가 필요하며 긴급·중기 과제를 분리해 접근하겠다고 정리",
+          "quote": "학교 전반에 걸쳐서 학교별로 교실별로 시험 어떻게 할 건지 CCTV에 대한 논의도 사회적 합의도 필요하고... 긴급하게 닥친 것과 그 중기로 봐야 될 것과 좀 분리해서 다시 좀 보겠습니다.",
+          "timestamp": 4080,
+          "inReplyTo": 21
+        },
+        {
+          "speakerId": "unknown",
+          "kind": "발언",
+          "summary": "공공기관 채용시험 대책은 오후 2시 총리 주재 TF 회의에서 발표 예정",
+          "quote": "공공기관 채용하고 관련해서는 2시에 총리 주제 TT TF 회의할 때요.",
+          "timestamp": 4103,
+          "inReplyTo": 22
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "시험 공정성 문제는 사회 근간을 훼손하는 중대 범죄임을 재차 강조",
+          "quote": "이게 시험의 공정성 문제가 한두 사람이 셋치 얘기하는 문제가 아니고 우리 사회의 정말 근간을 뒤되는 중대 범죄이거든요.",
+          "timestamp": 4147,
+          "inReplyTo": 23
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "온라인 커뮤니티·SNS 지적사항을 적극 모니터링할 것을 당부",
+          "quote": "커뮤니티나 SNS상으로 지적되는 문제들을 잘 체크를 해야 됩니다. 이게 제일 민감한 데거든요.",
+          "timestamp": 4197,
+          "inReplyTo": 24
+        }
+      ]
+    },
+    {
+      "id": "ex-08",
+      "topic": "수시합격 후 수능 부정행위 시 처리 방안",
+      "turns": [
+        {
+          "speakerId": "president",
+          "kind": "질문",
+          "summary": "수시 합격 후 수능 부정행위가 발견된 경우 합격 취소 여부 질의",
+          "quote": "수시에 합격을 해 놓고 수능 부정을 한 경우가 있대요. 그 뭐 그런게 지금이 막 올라오고 있어.",
+          "timestamp": 4273,
+          "inReplyTo": null
+        },
+        {
+          "speakerId": "president",
+          "kind": "질문",
+          "summary": "선후 관계에 관계없이 어떻게 조치할지 구체적 질문",
+          "quote": "수시에 합격했는데 수능에 부정을 했다. 아니면 이거 뭐 전 후더라도 이거 어떻게 할 거냐?",
+          "timestamp": 4291,
+          "inReplyTo": 0
+        },
+        {
+          "speakerId": "unknown",
+          "kind": "답변",
+          "summary": "온라인에서 유사 사례가 제기되어 대학에 재검토를 지시 중",
+          "quote": "지금 그런 사례가 온라인에 문제 제기되는 사례가 있습니다.",
+          "timestamp": 4302,
+          "inReplyTo": 1
+        },
+        {
+          "speakerId": "president",
+          "kind": "질문",
+          "summary": "실제 사례가 있다면 수시 합격도 취소해야 하는지 재확인",
+          "quote": "만약에 실제로 있다면 그 수시 합격도 취소시켜야 되는 거 아닌가?",
+          "timestamp": 4315,
+          "inReplyTo": 2
+        },
+        {
+          "speakerId": "unknown",
+          "kind": "답변",
+          "summary": "현행 윤리기준으로 재학생 퇴학은 가능하나 입학 관련 법률 명확화가 필요하다고 설명",
+          "quote": "대학의 재학생이 그런 경우에는 어쨌든 윤리 기준 위반이니까 이제 퇴학을 할 수 있는데요. 이것도 사실 그 입학 관련에서 연관성이 있기 때문에 이것은 저희가 좀 법률걸 좀 명확히 하더라도 어떤 조치가 있어야 될 것 같아.",
+          "timestamp": 4320,
+          "inReplyTo": 3
+        },
+        {
+          "speakerId": "president",
+          "kind": "지시",
+          "summary": "입학 선후를 가리지 않고 이미 입학한 경우도 포함해 조치할 것을 지시",
+          "quote": "전후를 가리지 말고 네. 네. 이미 입학한 거까지 이렇게 하는 판인데",
+          "timestamp": 4337,
+          "inReplyTo": 4
+        },
+        {
+          "speakerId": "unknown",
+          "kind": "답변",
+          "summary": "해당 사례는 스마트기기 부정이 아닌 사회탐구 과목 답안 작성 시점 조작의 전형적 유형임을 설명",
+          "quote": "지금 온라인에 이제 나온 그 사례는 어 스마트 기기 활용한 부정행위는 아니 아니고 저희가 부정행위 여러 유형 중에 매년 있는 건데요.",
+          "timestamp": 4357,
+          "inReplyTo": 5
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "부정행위 전 유형을 정리하고 미비점을 보완해 강력 대응하겠다고 정리",
+          "quote": "말씀 주신 것처럼 뭐 어떤 유형의 부정행이든 정리해서 좀 미비한 점이 있다면 제도 보안하고요. 강력하게 대응하겠다는 말씀드리고",
+          "timestamp": 4387,
+          "inReplyTo": 6
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "자수 시 제재는 유지하되 감경하고, 타인 제보 시에만 포상하는 방식으로 정비 계획",
+          "quote": "자기 행위를 자수하면 처벌을 감경해 주는 대신에 제재는 그대로 하는 거고 대신에 다른 사람 행위를 제보하면 포상은 그냥 하는 걸로네",
+          "timestamp": 4408,
+          "inReplyTo": 7
+        }
+      ]
+    },
+    {
+      "id": "ex-09",
+      "topic": "지역화폐 및 골목상권 지원 규모",
+      "turns": [
+        {
+          "speakerId": "president",
+          "kind": "질문",
+          "summary": "내년 지역화폐 지원 규모와 할인 비율 질의",
+          "quote": "지역 화폐 발행 총액은 얼마고 지원 비율이 문제인데 얼마나 혜택이 있느냐",
+          "timestamp": 5242,
+          "inReplyTo": null
+        },
+        {
+          "speakerId": "moef-minister",
+          "kind": "답변",
+          "summary": "올해 1조1천억 미만에서 1조3~4천억으로 증액, 국회서 추가 증액 논의 중",
+          "quote": "올해가 1조 1천억 미만이었는데 1조 3 한 4천까지 증액을 했고요. 국회에서 어 1조 이상 더 증액 논의가 이루어지고 있습니다.",
+          "timestamp": 5252,
+          "inReplyTo": 0
+        },
+        {
+          "speakerId": "moef-minister",
+          "kind": "보고",
+          "summary": "골목상권 활성화는 지역사랑상품권과 오늘의 상품권 두 축으로 추진",
+          "quote": "골목상권 활성화 관련해서 크게 두 가지 축입니다. 지역 사랑 상품권하고 오늘의 상품권입니다.",
+          "timestamp": 5325,
+          "inReplyTo": 1
+        },
+        {
+          "speakerId": "president",
+          "kind": "질문",
+          "summary": "지역화폐 발행 총액 재확인",
+          "quote": "지역 화폐 발행 총액은 30몇 조",
+          "timestamp": 5484,
+          "inReplyTo": 2
+        },
+        {
+          "speakerId": "moef-minister",
+          "kind": "답변",
+          "summary": "발행 총액은 약 32조 원으로 예정",
+          "quote": "32조 정도로 예정입니다.",
+          "timestamp": 5505,
+          "inReplyTo": 3
+        },
+        {
+          "speakerId": "president",
+          "kind": "질문",
+          "summary": "국민 할인 혜택 비율 재질의",
+          "quote": "지원 비율이 문젠데 얼마나 혜택이 있느냐",
+          "timestamp": 5516,
+          "inReplyTo": 4
+        },
+        {
+          "speakerId": "moef-minister",
+          "kind": "답변",
+          "summary": "지역에 따라 8~11% 할인, 명절·행사 시 추가 5% 할인 가능",
+          "quote": "8%에서 11%까지 그 할인을 받습니다. 지역에 따라서요.",
+          "timestamp": 5520,
+          "inReplyTo": 5
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "정책 확정 발표 시 설명을 더 명확히 할 것을 당부",
+          "quote": "하여튼 나중에 확정돼서 발표할 때 설명을 좀 잘하실 필요가 있겠네요.",
+          "timestamp": 5626,
+          "inReplyTo": 6
+        }
+      ]
+    },
+    {
+      "id": "ex-10",
+      "topic": "최근 주가 변동성 대응",
+      "turns": [
+        {
+          "speakerId": "president",
+          "kind": "질문",
+          "summary": "최근 주가 급등락에 대한 금융위 대응책 질의",
+          "quote": "정말이 오늘도 뭐 주가가 어제 떨어졌다 오늘은 또 뭐 폭등하고이 막 널널뛰기 같은데 이에 대한 대응 대책이 좀 필요하기는 한데",
+          "timestamp": 5652,
+          "inReplyTo": null
+        },
+        {
+          "speakerId": "fsc-chairman",
+          "kind": "답변",
+          "summary": "단기·중기·장기로 나누어 준비 중이며 금융체질 개선을 지속 추진",
+          "quote": "단기는 저희들이 지금 준비된 컨디션 브레라트 하고 중장기까지 해서 체질 개선을 계속 해 나가겠습니다.",
+          "timestamp": 5698,
+          "inReplyTo": 0
+        }
+      ]
+    },
+    {
+      "id": "ex-11",
+      "topic": "부정행위자 타 시험 응시제한 확대 검토",
+      "turns": [
+        {
+          "speakerId": "president",
+          "kind": "질문",
+          "summary": "수능 부정행위자 10년 응시제한을 다른 시험에도 적용해야 하는지 질의",
+          "quote": "시험 부정을 하면 우리가 이제 수능 같은 경우 10년 동안 못 보게 하는 걸로 이렇게 방침을 정했는데 그럼 다른 시험도 못 보게 해야 되는 거 아니냐?",
+          "timestamp": 5728,
+          "inReplyTo": null
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "부정행위자가 다른 시험에서도 부정을 반복할 수 있어 일정 기간 타 시험 응시도 제한해야 한다는 의견",
+          "quote": "기술을 발휘해 가지고 컨닝을 했는데 또 딴데 가서 또 그러면 그것도 문제잖아요. 일정 기간은 다른 시험도 못 보게 하는게 맞지 않을까 싶은데.",
+          "timestamp": 5783,
+          "inReplyTo": 0
+        },
+        {
+          "speakerId": "moj-minister",
+          "kind": "답변",
+          "summary": "공무원시험 등 영역별 고민이 필요하다고 답변",
+          "quote": "공무원 시험은 어떻게 할 건가를 이런 부분에 대한 고민 좀 있어야 된다는 생각이 듭니다.",
+          "timestamp": 5806,
+          "inReplyTo": 1
+        },
+        {
+          "speakerId": "president",
+          "kind": "추가질문",
+          "summary": "부정행위자가 여러 시험에서 동시 수석을 하는 사례에 대한 추가 제재 검토 요청",
+          "quote": "보통 이번에도 문제된 사람들이 보면 여기도 가서 1등하고 저기도 1등하고... 완전히 온 동네 혼선을 초래하던데",
+          "timestamp": 5878,
+          "inReplyTo": 2
+        },
+        {
+          "speakerId": "moj-minister",
+          "kind": "답변",
+          "summary": "좋은 지적이며 추가 제재 문제를 고민하겠다고 답변",
+          "quote": "",
+          "timestamp": 5957,
+          "inReplyTo": 3
+        }
+      ]
+    },
+    {
+      "id": "ex-12",
+      "topic": "배달 수수료 대책",
+      "turns": [
+        {
+          "speakerId": "unknown",
+          "kind": "발언",
+          "summary": "배달 수수료가 높다는 민원이 지속됨을 보고",
+          "quote": "배달 수수료 높다는 얘기는 제가 시장 갈 때마다 듣는 얘긴데 뭔 수가 없을지 참 고민이긴 합니다.",
+          "timestamp": 5421,
+          "inReplyTo": null
+        },
+        {
+          "speakerId": "unknown",
+          "kind": "질문",
+          "summary": "배달 수수료 담당 부처 확인",
+          "quote": "배달 수수료는 누구 담당이에요?",
+          "timestamp": 5429,
+          "inReplyTo": 0
+        },
+        {
+          "speakerId": "ftc-chairman",
+          "kind": "답변",
+          "summary": "공정거래위원회 담당임을 확인",
+          "quote": "공정입니다.",
+          "timestamp": 5433,
+          "inReplyTo": 1
+        },
+        {
+          "speakerId": "president",
+          "kind": "지시",
+          "summary": "배달 수수료 대책을 잘 마련할 것을 지시",
+          "quote": "대책을 잘 세워봐 주십시오. 너무 제가 시장 갈 때마다 그 얘기 나오면 가슴이 철렁해요.",
+          "timestamp": 5436,
+          "inReplyTo": 2
+        },
+        {
+          "speakerId": "unknown",
+          "kind": "발언",
+          "summary": "규제는 공정위, 상생 배달앱 육성은 중기부 담당임을 설명",
+          "quote": "규제는 공정위가 담당하고 상생 배달앱 육성은 중기부가 담당하고 있습니다.",
+          "timestamp": 5449,
+          "inReplyTo": 3
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "각 지역 공공배달앱을 통합해 경쟁 요소로 활용할 것을 제안",
+          "quote": "공공 배달 앱을 뭐 대규모로 하지는 않더라도 약간의 경쟁 요소로는 만들 수 있었지 않을까? 각 지역 지방들이 다 따로따로 하고 있는데 그걸 통합해서 하면은 효과가 좀 있지 않을까 싶기도 한데요.",
+          "timestamp": 5456,
+          "inReplyTo": 4
+        },
+        {
+          "speakerId": "unknown",
+          "kind": "질문",
+          "summary": "공공배달앱 통합 검토 여부 확인",
+          "quote": "그것 검토하고 계시죠?",
+          "timestamp": 5475,
+          "inReplyTo": 5
+        },
+        {
+          "speakerId": "unknown",
+          "kind": "답변",
+          "summary": "예산안에 일부 반영해 검토·추진 중임을 답변",
+          "quote": "검토하고 있고 이번에 예산안에도 일부 내용이 반영돼서 추진하고 있습니다.",
+          "timestamp": 5476,
+          "inReplyTo": 6
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "일부 시장 점유를 통한 경쟁 비교 체계 구축 필요성 재강조",
+          "quote": "어쨌든 일부 시장이라도 좀 차지하고 있으면서 경쟁에서 비교할 수 있게 그건 만들어야 될 것 같긴 해요.",
+          "timestamp": 5482,
+          "inReplyTo": 7
+        }
+      ]
+    },
+    {
+      "id": "ex-13",
+      "topic": "산업통상부 수출 성과 및 중소기업 지원",
+      "turns": [
+        {
+          "speakerId": "president",
+          "kind": "질문",
+          "summary": "화장품 등 K소비재 수출 증가 현황 질의",
+          "quote": "화장품 식품은 대기업들이 많고 하여튼 화장품들이 많이 진출하는 거 같긴 해요.",
+          "timestamp": 4668,
+          "inReplyTo": null
+        },
+        {
+          "speakerId": "motie-minister",
+          "kind": "답변",
+          "summary": "화장품 수출 급증과 K소비제품 전반의 성장 추세를 보고",
+          "quote": "이번에 화장품이 굉장히 수출이 많이 늘어나면서 보태습니다. K 소비제가 전반적으로 성장하고 있고",
+          "timestamp": 4683,
+          "inReplyTo": 0
+        },
+        {
+          "speakerId": "president",
+          "kind": "질문",
+          "summary": "중소기업 수출 규모 질의",
+          "quote": "중소기업 수출이",
+          "timestamp": 4728,
+          "inReplyTo": 1
+        },
+        {
+          "speakerId": "motie-minister",
+          "kind": "답변",
+          "summary": "중소기업 수출이 1천억 달러를 돌파했다고 보고",
+          "quote": "올해 중소기업 수출이 95년도 수출 전체만큼 1천억 불이 넘었습니다.",
+          "timestamp": 4738,
+          "inReplyTo": 2
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "문화적 호감도가 한국산 제품 선호와 직결됨을 강조하며 중소기업 시장개척 지원 강화 당부",
+          "quote": "중국이 한국에 호감도를 많이 가지면 한국 상품에 대한 수요가 확 늘어나거든요.",
+          "timestamp": 4814,
+          "inReplyTo": 3
+        },
+        {
+          "speakerId": "president",
+          "kind": "지시",
+          "summary": "중소기업의 시장 개척 지원에 산업통상부가 더 신경 쓸 것을 지시",
+          "quote": "특히 중소기업들은 시장 개척과 관련된 영향이 많이 부족하기 때문에 우리 장관이 신경을 많이 쓰셔야 될 것 같아요.",
+          "timestamp": 4844,
+          "inReplyTo": 4
+        },
+        {
+          "speakerId": "motie-minister",
+          "kind": "답변",
+          "summary": "체계적 지원 대책을 마련하겠다고 답변",
+          "quote": "특별히 신경 써서 체계적인 지원 대책 마련하겠습니다.",
+          "timestamp": 4874,
+          "inReplyTo": 5
+        }
+      ]
+    }
+  ],
+  "directives": [
+    {
+      "id": "dir-2026-11-24-01",
+      "from": "president",
+      "to": [
+        "moe-minister",
+        "moel-minister"
+      ],
+      "content": "AI 악용 부정행위에 대응해 국가 시험 제도를 A부터 Z까지 전면적·신속하게 개편할 것",
+      "timestamp": 627,
+      "tags": [
+        "AI기본법",
+        "규제"
+      ],
+      "status": "issued",
+      "followUps": []
+    },
+    {
+      "id": "dir-2026-11-24-02",
+      "from": "president",
+      "to": [
+        "moe-minister",
+        "moel-minister"
+      ],
+      "content": "국가 시험 전반에 대한 범정부 합동 조사를 통해 숨어 있던 부정 행위를 밝혀내고 철저히 책임을 물을 것",
+      "timestamp": 1159,
+      "tags": [
+        "규제"
+      ],
+      "status": "issued",
+      "followUps": []
+    },
+    {
+      "id": "dir-2026-11-24-03",
+      "from": "president",
+      "to": [
+        "moe-minister",
+        "moel-minister"
+      ],
+      "content": "AI 기업과의 협조, 신고센터 운영, 포상 제도 등을 통해 모든 부정행위 의심 사례를 추적하고 엄정하게 처벌할 것",
+      "timestamp": 1200,
+      "tags": [
+        "AI기본법",
+        "규제"
+      ],
+      "status": "issued",
+      "followUps": []
+    },
+    {
+      "id": "dir-2026-11-24-04",
+      "from": "president",
+      "to": [
+        "moe-minister",
+        "moel-minister",
+        "moj-minister"
+      ],
+      "content": "관련 법령 정비로 부정행위 처벌·제재 수위를 획기적으로 강화하고 시험지 불법촬영·유출을 원천 차단할 것",
+      "timestamp": 1217,
+      "tags": [
+        "규제"
+      ],
+      "status": "issued",
+      "followUps": []
+    },
+    {
+      "id": "dir-2026-11-24-05",
+      "from": "president",
+      "to": [
+        "moj-minister"
+      ],
+      "content": "사이비 종교 단체 해산 관련 그간의 검토 현황과 향후 계획을 별도 보고할 것",
+      "timestamp": 1319,
+      "tags": [],
+      "status": "issued",
+      "followUps": []
+    },
+    {
+      "id": "dir-2026-11-24-06",
+      "from": "president",
+      "to": [
+        "fsc-chairman"
+      ],
+      "content": "자본시장 개혁 TF의 강도와 속도를 높이고 부처 칸막이를 없애며 민간 참여를 확대할 것",
+      "timestamp": 1716,
+      "tags": [
+        "규제"
+      ],
+      "status": "issued",
+      "followUps": []
+    },
+    {
+      "id": "dir-2026-11-24-07",
+      "from": "president",
+      "to": [
+        "fsc-chairman"
+      ],
+      "content": "자본시장 개혁 TF 책임자로 민간의 뛰어난 인물을 영입하고 추진 속도를 높일 것",
+      "timestamp": 1738,
+      "tags": [
+        "규제"
+      ],
+      "status": "issued",
+      "followUps": []
+    },
+    {
+      "id": "dir-2026-11-24-08",
+      "from": "president",
+      "to": [
+        "moe-minister"
+      ],
+      "content": "수시 합격 후 수능 부정행위가 적발된 경우 선후를 가리지 않고 이미 입학한 경우까지 포함하여 조치할 것",
+      "timestamp": 4337,
+      "tags": [
+        "규제"
+      ],
+      "status": "issued",
+      "followUps": []
+    },
+    {
+      "id": "dir-2026-11-24-09",
+      "from": "president",
+      "to": [
+        "ftc-chairman"
+      ],
+      "content": "배달 수수료 문제에 대한 대책을 마련할 것",
+      "timestamp": 5436,
+      "tags": [],
+      "status": "issued",
+      "followUps": []
+    }
+  ],
+  "aiDataPolicy": [
+    {
+      "topic": "UN 전자정부 평가와 AI 민주정부",
+      "speakerId": "mois-minister",
+      "summary": "AI 민주정부 지향 아래 전자정부 기반 위에 AI를 통한 국민 서비스를 확대해온 것이 UN 평가 세계 1위 달성의 비결이라고 설명",
+      "quote": "우리 정부는 AI 민주정부를 지향해서 그동안 전자정부에서부터 디지털 정부의 기반을 다진 위에 AI를 통한 국민 서비스를 늘려왔습니다.",
+      "timestamp": 51,
+      "tags": [
+        "공공데이터",
+        "AI인프라"
+      ]
+    },
+    {
+      "topic": "UN 평가 기준의 AI 시대 전환",
+      "speakerId": "mois-minister",
+      "summary": "UN 평가가 디지털 인프라 중심에서 AI 시대에 맞는 정부 평가로 진화했다고 설명",
+      "quote": "UN이 그동안의 디지털 인프라만 평가하는 데서 더 나아가서 AI 시대에 맞는 정부에 대한 평가를 했다는 점입니다.",
+      "timestamp": 102,
+      "tags": [
+        "공공데이터"
+      ]
+    },
+    {
+      "topic": "세계 최고의 AI 민주정부 목표",
+      "speakerId": "mois-minister",
+      "summary": "국민이 신청하지 않아도 혜택을 제공하는 선제적 AI 민주정부 구현을 향후 목표로 제시",
+      "quote": "세계 최고의 AI 민주정부를 구현하겠다는 것입니다. 국민 모두에게 묻지 않아도 찾아가서 어떤 혜택을 받을 수 있는지 정부의 서비스를 알리고 신청하지 않아도 제공하는 그런 유능하고 똑똑한 정부를 만들겠다는 것인데요.",
+      "timestamp": 141,
+      "tags": [
+        "공공데이터",
+        "AI인프라"
+      ]
+    },
+    {
+      "topic": "한아세안 AI 동맹 이니셔티브",
+      "speakerId": "president",
+      "summary": "아세안 정상회의에서 한아세안 AI 동맹 이니셔티브와 문화창조산업 이니셔티브를 새롭게 제안",
+      "quote": "한아세안 AI 동맹 이니셔티브와 한아세안 문화 창조산업 이니셔티브입니다.",
+      "timestamp": 437,
+      "tags": [
+        "AI인프라"
+      ]
+    },
+    {
+      "topic": "수능 AI 악용 부정행위 대응",
+      "speakerId": "president",
+      "summary": "AI를 악용한 부정행위를 사회 질서를 훼손하는 중대 범죄로 규정하고 국가 시험 제도의 전면 개편을 지시",
+      "quote": "인공지능을 악용한 부정행위는 공정성과 신뢰성을 훼손해서 우리 사회의 기본 질서를 기들게 합니다. 중대한 범죄입니다. 변화된 환경에 맞게 국가 시험 제도를 A부터 Z까지 전면적으로 신속하게 개편해야겠습니다.",
+      "timestamp": 627,
+      "tags": [
+        "규제",
+        "AI기본법"
+      ]
+    },
+    {
+      "topic": "AI 시대 시험·평가 방식 변화",
+      "speakerId": "president",
+      "summary": "본격적인 AI 시대를 맞아 기존 시험·평가 방식의 변화 필요성을 제기",
+      "quote": "특히 본격적인 인공지능 시대를 맞이해 기존의 시험과 평가 방식의 변화가 필요한 것은 아닌지도 이제 고민을 해야 될 때입니다.",
+      "timestamp": 1241,
+      "tags": [
+        "규제"
+      ]
+    },
+    {
+      "topic": "한아세안·에이펙 AI 협력 사업",
+      "speakerId": "mofa-minister",
+      "summary": "한아세안 FTA 개선협상 타결과 함께 AI·문화·창조산업 분야 CSP 비전 협력사업, 에이펙 AI 대전환 의제 추진 계획을 보고",
+      "quote": "27년 한 아세안 FTA 개선협상의 실질적 타결을 포함해서 AI, 문화, 창조 산업 등 CSP 비전의 분야별 구체 협력 사업 계획을 성실히 이행하고",
+      "timestamp": 2378,
+      "tags": [
+        "AI인프라"
+      ]
+    },
+    {
+      "topic": "에이펙 AI 대전환 의제",
+      "speakerId": "mofa-minister",
+      "summary": "에이펙 차원의 AI 대전환 의제를 구체 협력사업으로 발전시키고 디지털 혁신기금 등 기여를 확대할 계획",
+      "quote": "AI 대전환, 인구 구조 변화 대응 등 에이펙 내 우리 주도 의제를 구체적으로 협력 사업으로 발전시키고 디지털 혁심 기금과 미래 번형 기금 등이펙 차원의 우리 기여를 확대해 나가면서",
+      "timestamp": 2437,
+      "tags": [
+        "AI인프라"
+      ]
+    },
+    {
+      "topic": "한아세안 AI 동행 이니셔티브 세부 사업",
+      "speakerId": "msit-minister",
+      "summary": "아세안 사회문제 해결을 위한 AI 관련 3대 분야 10개 세부사업을 5년간 3,400만 불 규모로 추진하며 AI 생태계 조성과 국내 기업 진출 기회 확대 목표",
+      "quote": "한세안 AI 동행 이니셔티브 통해서 어 저희가 아세안 사회 문제 결미 지속 가능한 AI 관련된 주제로 세 개 3대 분야 10개의 세부 사업을 추진합니다.",
+      "timestamp": 2676,
+      "tags": [
+        "AI인프라",
+        "인재양성"
+      ]
+    },
+    {
+      "topic": "AI와 잠재성장률",
+      "speakerId": "moef-minister",
+      "summary": "AI·반도체 투자에 따른 생산성 효과가 아직 충분히 반영되지 않았으며 AI 확산 시 총요소생산성 제고 효과를 기대할 수 있다고 설명",
+      "quote": "AI가 확산이 되면 생산성이 늘고 그러면서 기술에 기화된 이제 총 요소 생산성이 올라가는 효과를 거둘 수 있습니다.",
+      "timestamp": 3010,
+      "tags": [
+        "AI예산"
+      ]
+    },
+    {
+      "topic": "AI를 제2의 빅뱅으로 인식",
+      "speakerId": "president",
+      "summary": "AI를 제2의 빅뱅으로 평가하며 수능 사태를 계기로 국민이 AI의 영향력을 체감했다고 언급, 전 부처의 AI 대응 필요성 강조",
+      "quote": "어쨌든 이게 인공지능이라고 하는게 어제 어떤 분이 그러시던데 제2의 빅뱅이라고... 그 말이 맞는 거 같아요.",
+      "timestamp": 3044,
+      "tags": [
+        "AI기본법"
+      ]
+    },
+    {
+      "topic": "AI 부정행위 기술적 차단 방안",
+      "speakerId": "moe-minister",
+      "summary": "고등교육법·초중등교육법 신속 개정과 과기정통부 협력을 통해 AI 부정행위 기술적 차단 방안을 마련할 계획",
+      "quote": "고등 교육법과 초중등 교육법을 신속하게 해정하고 과기보의 협력을 통해서 AI 부정행위 기술적 차단 방안을 마련하겠습니다.",
+      "timestamp": 3361,
+      "tags": [
+        "규제",
+        "AI기본법"
+      ]
+    },
+    {
+      "topic": "AI 시대 자격제도 혁신",
+      "speakerId": "moel-minister",
+      "summary": "AI 시대에 맞춰 실기형·면접형 등 시험 방식을 다양화하고 AI 시대 새로운 사회협약 논의를 통해 자격검정 제도를 공론화할 계획",
+      "quote": "AI 시대에 맞추어 자격 자격 제도를 혁신하겠습니다. 실기형, 면접형 등 시험 방식 등을 다양화하고",
+      "timestamp": 3689,
+      "tags": [
+        "규제",
+        "인재양성"
+      ]
+    },
+    {
+      "topic": "필기시험의 AI 취약성과 대응 방향",
+      "speakerId": "unknown",
+      "summary": "사지선다형 필기시험이 AI에 취약하여 주관식·실기 확대 등 각국이 고민 중이라고 설명",
+      "quote": "대부분 필기 형태의 사지선다일 때는 굉장히 AI에 취약한 상황이고 그래서 이런 부분에서 대부분 구슬을 느리거나 실기를 느리거나 뭐 여러 방향들을 다 전 세계가 고민하고 있는 거 같은데",
+      "timestamp": 4040,
+      "tags": [
+        "규제"
+      ]
+    },
+    {
+      "topic": "AI 국민비서와 공공부문 AI 전환",
+      "speakerId": "president",
+      "summary": "AI 국민비서와 정부24를 통한 맞춤 서비스 제공, 공공부문 AI 전환 추진 성과를 소개하며 AI 민주정부로의 성장을 다짐",
+      "quote": "우리 국민주권 정부는 AI 국민비서의 맞춤 서비스 제공과 또 정부 24 온라인 민원 창구 등을 통해서 우리 국민 여러분들 곁에 정말 딱 붙어 있었고요. 체계적으로 공공부문 AI 전환도 적극 추진했습니다.",
+      "timestamp": 4515,
+      "tags": [
+        "공공데이터",
+        "AI인프라"
+      ]
+    }
+  ],
+  "tags": [
+    "UN전자정부평가",
+    "AI민주정부",
+    "아세안·에이펙순방",
+    "한중FTA",
+    "2027년경제정책방향",
+    "수능부정행위",
+    "국가자격시험",
+    "주택공급",
+    "미분양매입약정",
+    "자본시장개혁",
+    "공정거래",
+    "지역화폐",
+    "희망2027나눔캠페인",
+    "배달수수료"
+  ],
+  "videoId": "4zRuDBeXul8",
+  "videoUrl": "https://youtu.be/4zRuDBeXul8",
+  "duration": 5567,
+  "thumbnail": "https://i.ytimg.com/vi/4zRuDBeXul8/hqdefault.jpg",
+  "sources": [
+    {
+      "videoId": "US1m4Vipkm8",
+      "title": "[#이재명 LIVE] 언제나 낮은 자세로, 국민주권 원칙을 실천하겠습니다 | 제50회 국무회의",
+      "channelTitle": "이재명 (대통령실 공식)",
+      "url": "https://youtu.be/US1m4Vipkm8"
+    }
+  ]
+}

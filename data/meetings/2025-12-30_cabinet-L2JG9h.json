@@ -446,8 +446,15 @@
         "정교유착",
         "수사"
       ],
-      "status": "issued",
-      "followUps": []
+      "status": "reported",
+      "followUps": [
+        {
+          "meetingId": "2026-11-24-cabinet-4zRuDB",
+          "exchangeId": "ex-01",
+          "summary": "통일교·신천지 등 정교유착 사건 수사 현황과 사이비 종교 단체 해산 절차에 대한 별도 보고 지시",
+          "inferred": true
+        }
+      ]
     },
     {
       "id": "dir-2025-12-30-10",
