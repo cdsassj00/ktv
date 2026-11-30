@@ -28,17 +28,22 @@ const REJECT = [
   "[퀵클립] 국무회의에서 대통령이 강조한 세 가지",
 ];
 
+// --warn: 발견 사항을 모두 보고하되 종료코드 0 — 수집 파이프라인이 품질 문제
+// 하나로 멈추지 않게 한다(2026-09-30·11-24 사례: 요약 품질 문제가 8일치 수집 중단).
+// 개발·수동 실행은 기본값(실패 시 exit 1)으로 회귀를 잡는다.
+const WARN_ONLY = process.argv.includes("--warn");
+const mark = WARN_ONLY ? "WARN" : "FAIL";
 let failed = 0;
 
 for (const title of ACCEPT) {
   if (looksLikeClip(title) || classifyTitle(title) !== "cabinet") {
-    log(`FAIL 본편인데 제외됨: ${title}`);
+    log(`${mark} 본편인데 제외됨: ${title}`);
     failed++;
   }
 }
 for (const title of REJECT) {
   if (!looksLikeClip(title) && classifyTitle(title) === "cabinet") {
-    log(`FAIL 클립인데 채택됨: ${title}`);
+    log(`${mark} 클립인데 채택됨: ${title}`);
     failed++;
   }
 }
@@ -68,7 +73,7 @@ const servesOn = (t: Term | undefined, date: string) =>
 const pmIds = Object.keys(roster).filter((id) => /국무총리/.test(roster[id]?.role ?? ""));
 for (const id of pmIds) {
   if (!roster[id].term) {
-    log(`FAIL 총리 항목 ${id}(${roster[id].name})에 term(재임 기간)이 없음 — 날짜 필터가 무력화된다`);
+    log(`${mark} 총리 항목 ${id}(${roster[id].name})에 term(재임 기간)이 없음 — 날짜 필터가 무력화된다`);
     failed++;
   }
 }
@@ -76,7 +81,7 @@ for (const id of pmIds) {
 for (const date of ["2026-01-27", "2026-06-30", "2026-07-14", "2026-09-08"]) {
   const serving = pmIds.filter((id) => servesOn(roster[id].term, date));
   if (serving.length !== 1) {
-    log(`FAIL ${date} 기준 재직 총리가 ${serving.length}명 (${serving.join(", ") || "없음"})`);
+    log(`${mark} ${date} 기준 재직 총리가 ${serving.length}명 (${serving.join(", ") || "없음"})`);
     failed++;
   }
 }
@@ -96,7 +101,7 @@ for (const [id, s] of Object.entries(roster)) {
   const text = `${s.role ?? ""} ${(s as { org?: string }).org ?? ""}`;
   for (const r of RENAMES) {
     if (r.old.test(text)) {
-      log(`FAIL 명부 ${id}(${s.name})에 옛 부처명 "${r.oldName}" — 현재 명칭은 "${r.now}"`);
+      log(`${mark} 명부 ${id}(${s.name})에 옛 부처명 "${r.oldName}" — 현재 명칭은 "${r.now}"`);
       failed++;
     }
   }
@@ -108,16 +113,34 @@ for (const file of fs.readdirSync(MEETINGS_DIR)) {
   const body = fs.readFileSync(path.join(MEETINGS_DIR, file), "utf-8");
   for (const r of RENAMES) {
     if ((m.date ?? "") >= r.effective && r.old.test(body)) {
-      log(`FAIL ${file}(${m.date})에 옛 부처명 "${r.oldName}" — 시행 ${r.effective} 이후이므로 "${r.now}"`);
+      log(`${mark} ${file}(${m.date})에 옛 부처명 "${r.oldName}" — 시행 ${r.effective} 이후이므로 "${r.now}"`);
+      failed++;
+    }
+  }
+}
+
+// ── 요약 구조 ──────────────────────────────────────────────────
+// agenda·remarks 는 summary 안에 있어야 한다. 최상위에 평평하게 들어가면
+// 데이터는 멀쩡한데 화면만 "안건 0개"가 되고, 아무 단계도 실패하지 않는다(제50회).
+for (const file of fs.readdirSync(MEETINGS_DIR)) {
+  if (!file.endsWith(".json")) continue;
+  const m = readJson<Record<string, unknown>>(path.join(MEETINGS_DIR, file), {});
+  const summary = (m.summary ?? {}) as Record<string, unknown>;
+  for (const key of ["agenda", "remarks"]) {
+    const atTop = m[key];
+    const inSummary = summary[key];
+    if (Array.isArray(atTop) && atTop.length > 0 && (!Array.isArray(inSummary) || inSummary.length === 0)) {
+      log(`${mark} ${file}: ${key} ${atTop.length}건이 최상위에 있고 summary.${key}는 비었다 — 화면에 0건으로 보인다`);
       failed++;
     }
   }
 }
 
 if (failed) {
-  log(`파이프라인 규칙 점검 실패 ${failed}건`);
+  log(`${WARN_ONLY ? "파이프라인 규칙 점검 경고" : "파이프라인 규칙 점검 실패"} ${failed}건`);
+  if (WARN_ONLY) process.exit(0);
   process.exit(1);
 }
 log(
-  `파이프라인 규칙 점검 통과 (제목: 채택 ${ACCEPT.length} / 제외 ${REJECT.length} + 회차·연도, 명부: 총리 ${pmIds.length}명 재임기간·날짜별 유일성, 부처명: 개편 ${RENAMES.length}건 시행일 기준)`
+  `파이프라인 규칙 점검 통과 (제목: 채택 ${ACCEPT.length} / 제외 ${REJECT.length} + 회차·연도, 명부: 총리 ${pmIds.length}명 재임기간·날짜별 유일성, 부처명: 개편 ${RENAMES.length}건 시행일 기준, 구조: agenda·remarks 위치)`
 );
