@@ -125,6 +125,32 @@ JSON만 출력:
   }
 }
 
+/**
+ * LLM이 스키마를 살짝 비껴 쓴 경우를 제자리로 돌린다.
+ *
+ * agenda·remarks는 summary 안에 있어야 하는데(MeetingSummary), 모델이 최상위에
+ * 평평하게 내놓는 일이 있다. 그러면 데이터는 멀쩡한데 화면만 "안건 0개"가 된다
+ * — 파이프라인도 점검도 통과하므로 아무도 모른다(제50회 사례). 저장 직전에 옮긴다.
+ */
+function normalizeMeeting(meeting: Record<string, unknown>): Record<string, unknown> {
+  const summary = meeting.summary;
+  if (!summary || typeof summary !== "object") return meeting;
+  const s = summary as Record<string, unknown>;
+  const out = { ...meeting };
+  for (const key of ["agenda", "remarks"] as const) {
+    const inSummary = s[key];
+    const atTop = out[key];
+    const summaryEmpty = !Array.isArray(inSummary) || inSummary.length === 0;
+    if (summaryEmpty && Array.isArray(atTop) && atTop.length > 0) {
+      s[key] = atTop;
+      log(`  스키마 교정: 최상위 ${key} ${atTop.length}건을 summary.${key}로 이동`);
+    }
+    delete out[key];
+    if (!Array.isArray(s[key])) s[key] = [];
+  }
+  return { ...out, summary: s };
+}
+
 async function reduceMeeting(
   item: QueueItem,
   mapped: { segments: MappedSegment[]; aiDataRelated: number[] }[],
@@ -180,7 +206,7 @@ JSON만 출력 (스키마):
   // 3시간짜리 업무보고는 통합 요약 출력이 커서 잘리기 쉽다 → 넉넉히.
   const reduceMaxTokens = Number(process.env.REDUCE_MAX_TOKENS) || 32000;
   const text = await ask(prompt, reduceMaxTokens, "main");
-  const meeting = extractJson<Record<string, unknown>>(text);
+  const meeting = normalizeMeeting(extractJson<Record<string, unknown>>(text));
   return {
     ...meeting,
     id,
