@@ -1124,8 +1124,15 @@
       "tags": [
         "데이터거버넌스"
       ],
-      "status": "issued",
-      "followUps": []
+      "status": "reported",
+      "followUps": [
+        {
+          "meetingId": "2026-12-01-cabinet-I7E5iw",
+          "exchangeId": "ex-06",
+          "summary": "국가데이터 업무의 중심을 통계 작성에서 국가데이터 관리·활용으로 전환하고 정부24 혜택 통합안내 추진",
+          "inferred": true
+        }
+      ]
     },
     {
       "id": "dir-2026-11-10-17",

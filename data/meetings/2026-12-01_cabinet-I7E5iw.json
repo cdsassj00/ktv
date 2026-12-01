@@ -1,0 +1,1398 @@
+{
+  "id": "2026-12-01-cabinet-I7E5iw",
+  "type": "cabinet",
+  "title": "제51회 국무회의",
+  "date": "2026-12-01",
+  "summary": {
+    "oneLine": "정부가 강력범죄 대응 '초안전 사회 모두의 안심 365 프로젝트'와 '모두의 AI'를 비롯한 공공 AI 민생 서비스 확산 방안을 논의하고, 정부24 혜택 자동신청 확대 및 등기부 공개 등 데이터 개방 과제를 점검했다.",
+    "overview": "국무조정실장은 서울 송파 등 최근 발생한 이상동기·관계성 범죄에 대응하기 위해 가해자 처벌 강화, 사전 예방, 순찰 확대를 축으로 하는 범정부 종합대책을 보고했다. 법무부는 가정폭력 반의사불벌제 적용 배제, 가석방 없는 무기형 도입, 전자감독 확대를, 성평등가족부와 경찰청은 안심순찰대 신설과 찾아가는 상담·동행 지원을, 보건복지부는 공공 이송단 도입과 정신건강센터 인력 확충 등 행정입원 활성화 방안을 각각 보고했다. 대통령은 안심순찰대의 소속과 업무 설계, 지역 일자리 사업과의 연계, 반의사불벌제 폐지에 따른 경찰 인력 수요, 수용시설 확충 속도, 그리고 행정입원이 법대로 작동하지 않는 근본 원인(의사결정 단계의 공백, 소송 부담, 이송난, 전문인력 부족)을 집중적으로 질의하며 실효성 있는 집행 체계 마련을 지시했다.\n\n과학기술정보통신부는 생활·생업·안전·행정 4대 분야 46개 국민 체감형 AI 서비스와 12월 중순 출시 예정인 '모두의 AI' 플랫폼을 보고했다. 대통령은 독자 AI 모델의 신뢰·성능·메리트 확보 필요성을 강조하면서 완전 무료보다 데이터 배당·마일리지·토큰 경제 등 경쟁 요소를 가미한 인센티브 설계를 주문했고, 국가데이터처장과 방송미디어통신위원장 등이 AI 풀스택 해외 수출, 리터러시 교육, 미디어 바우처 연계 등을 제안했다. 행정안전부는 정부24를 통한 개인 맞춤 혜택 안내와 자동 신청 서비스 확대 계획을 보고했으나, 대통령은 실제 시행 여부와 각 부처 시스템이 단일 AI로 통합되지 않는 이유를 재차 확인하며 신속한 통합을 요구했다.\n\n경제 현안으로는 한국은행의 기준금리 인상(3%→3.25%)에 따른 민생 부담 완화, 경제지표와 체감경기 간 간극 해소, 내년도 예산안의 법정시한 내 처리 필요성이 논의되었고, 외교 분야에서는 다음날 예정된 재외공관 업무보고를 앞두고 재외공관의 국민·기업 보호 및 투명한 외교 수행이 강조되었다.\n\n국민제안 코너에서는 전자발찌 감시 강화, AI 서비스 확산에 대한 기대, 해킹 대비, 인터넷 등기부 통합 공개 요청이 소개되었고, 대통령은 토지·건물 등기부가 공시 목적의 공개 문서임에도 디지털 시대에 통합 조회가 안 되는 점을 지적하며 법원 예산 지원을 포함한 공개 방안 점검을 지시했다. 공정거래위원회는 AI 가상인물 활용 광고의 소비자 오인 방지를 위한 표시 지침 개정 캠페인 영상을 보고했다.",
+    "agenda": [
+      {
+        "title": "초안전 사회 모두의 안심 365 프로젝트(반사회적 강력범죄 대응방안)",
+        "summary": "국무조정실·법무부·성평등가족부·경찰청·보건복지부가 가해자 관리 강화, 피해자 보호, 정신건강 대응체계 구축 등 범정부 종합대책 보고",
+        "timestamp": 1416
+      },
+      {
+        "title": "삶을 바꾸는 AI: 공공 AI 민생 프로젝트와 '모두의 AI'",
+        "summary": "과학기술정보통신부가 생활·생업·안전·행정 4대 분야 AI 서비스 46개와 12월 중순 출시 예정 통합 AI 플랫폼 '모두의 AI' 보고",
+        "timestamp": 4575
+      },
+      {
+        "title": "정부24 혜택 통합안내 및 자동신청 확대",
+        "summary": "행정안전부가 개인 맞춤 혜택 확인, AI 안내, 자동 접수 서비스 확대 계획 보고",
+        "timestamp": 1008
+      },
+      {
+        "title": "AI 가상인물 광고 표시 지침 캠페인",
+        "summary": "공정거래위원회가 AI 가상인물을 활용한 소비자 오인 방지 광고 심사 지침 개정 캠페인 영상 소개",
+        "timestamp": 127
+      }
+    ],
+    "remarks": [
+      {
+        "speakerId": "president",
+        "quote": "국가는 언제 어디서든 한시도 빈틈없이 국민의 생명과 안전을 지켜야 할 막중한 책임을 가지고 있습니다.",
+        "context": "강력범죄 대응 보고에 앞선 모두발언",
+        "timestamp": 1448
+      },
+      {
+        "speakerId": "president",
+        "quote": "정신 질환에 대한 우리 사회의 대응은 사실 과학과 미신 사이에서 왔다 갔다 해요. 과학화해야지.",
+        "context": "행정입원 제도 미작동 문제를 논의하며",
+        "timestamp": 67
+      },
+      {
+        "speakerId": "president",
+        "quote": "무료는 별로 바람직하지 않습니다. 국민들에게 부담을 드리지는 않으면서도 무료는 아닌 방법을 강구해야죠.",
+        "context": "모두의 AI 이용 인센티브 설계 논의",
+        "timestamp": 673
+      },
+      {
+        "speakerId": "president",
+        "quote": "전 세계에 사실은 이런 독자적인 모델을 구축하는 데가 미국, 중국 배우는 대한민국이 거의 유일하지 않아요.",
+        "context": "독자 AI 모델 전략의 세계적 희소성 강조",
+        "timestamp": 5340
+      },
+      {
+        "speakerId": "president",
+        "quote": "토지 등기부, 건물 등기부는 보라고 공개하는게 공개 목적으로 만든 국가 문서인데 지금이 온 인공지능 디지털 시대에 하나만 찍어 가지고 그것만 볼 수 있다. 이거 이상한 거 같아요.",
+        "context": "국민제안 등기부 통합공개 요청에 대한 반응",
+        "timestamp": 132
+      }
+    ]
+  },
+  "exchanges": [
+    {
+      "id": "ex-01",
+      "topic": "안심순찰대 소속·운영방식 및 업무설계",
+      "turns": [
+        {
+          "speakerId": "president",
+          "kind": "질문",
+          "summary": "안심 순찰대를 경찰청 소속으로 만들 계획인지 확인",
+          "quote": "이거 안심 순찰할 때에 이거를 경찰청 소속으로 만들 생각인가요?",
+          "timestamp": 3755,
+          "inReplyTo": null
+        },
+        {
+          "speakerId": "knpa-commissioner",
+          "kind": "답변",
+          "summary": "현재 35개 경찰서에서 1,550명 규모로 시범 운용 예정",
+          "quote": "현재 35개의 경찰서에서 1,550명 정도로 시범 운용을 앞두고 있습니다.",
+          "timestamp": 3819,
+          "inReplyTo": 0
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "성남시장 시절 소규모 안심순찰대 운영 경험 공유, 종합복지서비스 필요성 강조",
+          "quote": "제가 성남 시장일 때에 이걸 일부 소규모로 운영을 했던 일이 있는데 순찰 자체가 의미 있고 도움이 필요한 노인 등 위험한 사람들을 파악할 수 있습니다.",
+          "timestamp": 3829,
+          "inReplyTo": 1
+        },
+        {
+          "speakerId": "president",
+          "kind": "질문",
+          "summary": "업무 내용 구성 방식 확인",
+          "quote": "업무 내용을 어떻게 정하고 있어요?",
+          "timestamp": 3920,
+          "inReplyTo": 2
+        },
+        {
+          "speakerId": "knpa-commissioner",
+          "kind": "답변",
+          "summary": "피해자 주거지 순찰 등 다양한 임무 개발 중",
+          "quote": "관계성 범죄 피해자 주거지 주변 순찰이라든지 기타 범죄 취약지 순찰 외에 다양한 임무를 개발하고 있습니다.",
+          "timestamp": 3922,
+          "inReplyTo": 3
+        },
+        {
+          "speakerId": "president",
+          "kind": "질문",
+          "summary": "홍반장식 야간 구역 순찰 모델 도입 가능성 질문",
+          "quote": "야간의 그 특정 구역을 맡아 가지고 팀을 짜 가지고 이렇게 순찰을 하고 도움이 필요한 노인 안부도 묻고 이렇게 옛날 홍반장 같은 모델이 가능한가요?",
+          "timestamp": 3952,
+          "inReplyTo": 4
+        },
+        {
+          "speakerId": "knpa-commissioner",
+          "kind": "답변",
+          "summary": "지방정부 차원 운영 현황은 정확히 파악되지 않음",
+          "quote": "기동순찰대라고 해서 자율 방법과 별도의 조직이 또 있고, 지방 정부 차원에서 하고 있는 상황은 정확하게 파악이 안 되고 있는 상황입니다.",
+          "timestamp": 4007,
+          "inReplyTo": 5
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "가정폭력 반의사불벌제 폐지 시 경찰 인력 수요 증가 우려",
+          "quote": "가정 폭력 범죄를 반의사 불벌제에서 빼면 연간 신고되는 건수가 30만 건 가까이 되는데 반의사 불벌제가 폐지되면 경찰 인력이 엄청나게 필요하지 않습니까?",
+          "timestamp": 4025,
+          "inReplyTo": 6
+        },
+        {
+          "speakerId": "knpa-commissioner",
+          "kind": "답변",
+          "summary": "가정폭력 신고 연간 30만 건 규모 확인",
+          "quote": "가정 폭력으로 신고되는 건수가 연간 한 30만 건 정도입니다.",
+          "timestamp": 4103,
+          "inReplyTo": 7
+        },
+        {
+          "speakerId": "president",
+          "kind": "질문",
+          "summary": "전국 순찰인력 규모 확인",
+          "quote": "주 순찰하는 그 인력이 전국적으로 얼마나 됩니까?",
+          "timestamp": 4122,
+          "inReplyTo": 8
+        },
+        {
+          "speakerId": "knpa-commissioner",
+          "kind": "답변",
+          "summary": "전국 지역경찰 5만여 명 중 1시점 투입 1만 2천여 명",
+          "quote": "전체 지역 경찰이 5만 여명이고 다만 사교대로 근무하다 보니 1시점에 투입되는 인원은 약 1만 2천명 정도입니다.",
+          "timestamp": 4127,
+          "inReplyTo": 9
+        },
+        {
+          "speakerId": "president",
+          "kind": "질문",
+          "summary": "취약 시간대 집중 운영 여부 확인",
+          "quote": "안심 순찰대를 운영하면 주로는 취약 시간대에 운영하게 되지 않겠어요?",
+          "timestamp": 4136,
+          "inReplyTo": 10
+        },
+        {
+          "speakerId": "knpa-commissioner",
+          "kind": "답변",
+          "summary": "오전·오후·심야 하루 8시간 근무 계획",
+          "quote": "지금 계획으로는 오전 시간대, 오후 시간대, 심야 시간대에서 하루 8시간 기준으로 근무하도록 준비하고 있습니다.",
+          "timestamp": 4142,
+          "inReplyTo": 11
+        },
+        {
+          "speakerId": "president",
+          "kind": "질문",
+          "summary": "근무시간 분할 운영 가능 여부 확인",
+          "quote": "근데 오전에 몇 시간 끊어서 하고 오후에 몇 시간 끊어고 그렇게 할 수 없잖아요. 예를 들면 나는 하루에 4시간씩만 해 볼래 하는 경우도 쓸 수 있습니까?",
+          "timestamp": 4159,
+          "inReplyTo": 12
+        },
+        {
+          "speakerId": "knpa-commissioner",
+          "kind": "답변",
+          "summary": "근무시간 분할 운영 검토 중",
+          "quote": "희망하기에 따라서 오전에 4시간, 심야에 4시간 이렇게도 검토는 가능합니다.",
+          "timestamp": 4206,
+          "inReplyTo": 13
+        },
+        {
+          "speakerId": "president",
+          "kind": "질문",
+          "summary": "안심순찰대 운영으로 경찰 수사인력 전환 가능성 확인",
+          "quote": "안심 순찰들을 운영하면 경찰 순찰 인력을 수사 인력이나 이런 쪽으로 좀 전환이 가능합니까?",
+          "timestamp": 4235,
+          "inReplyTo": 14
+        },
+        {
+          "speakerId": "knpa-commissioner",
+          "kind": "답변",
+          "summary": "전면 대체는 어렵지만 정착 후 일부 전환 배치 기대",
+          "quote": "안심 순찰이 경찰을 대체하는 개념보다는 보완하는 단계입니다. 정착이 되면 순찰 담당 인력을 수사나 다른 쪽으로 좀 전환 배치도 가능할 것으로 기대됩니다.",
+          "timestamp": 4242,
+          "inReplyTo": 15
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "생산적 공공일자리 확대와 업무설계의 중요성 강조",
+          "quote": "생산적 공공 일자리 사업도 확대를 해야 되는데 안심 순찰대에 대해서는 수요도 꽤 많긴 한데 그 업무 설계를 어떻게 하느냐가 매우 중요할 것 같아요.",
+          "timestamp": 4312,
+          "inReplyTo": 16
+        },
+        {
+          "speakerId": "knpa-commissioner",
+          "kind": "답변",
+          "summary": "별도 TF 구성해 채용·교육·복지·평가 전반 경찰훈령 반영 작업 진행 중, 최종 1만명 목표",
+          "quote": "당장 내년에는 1,500명 정도로 35개 경찰서에서 운용하지만 궁극적으로는 만 명 목표로 업무를 추진하고 있습니다.",
+          "timestamp": 4345,
+          "inReplyTo": 17
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "업무설계 비효율 방지, 순찰 외 추가업무 고민 요청, 복지 관점 접근 강조",
+          "quote": "순찰 업무가 생기면 경찰이라는 시각에서만 업무를 하게 되는 경우하고 지역 사회 복지 차원에서 접근하는 건 완전히 다릅니다.",
+          "timestamp": 4426,
+          "inReplyTo": 18
+        },
+        {
+          "speakerId": "mohw-minister",
+          "kind": "발언",
+          "summary": "경찰은 집중 순찰, 복지부는 복지영역 발굴 역할 분담 제안",
+          "quote": "홍관장 같은 구조의 제도라면 경찰은 주로 집중 순찰 관련된 부분에 관심이 더 많을 것 같고 복지는 복지 영역을 찾아내는데 역할을 할 수 있습니다.",
+          "timestamp": 4458,
+          "inReplyTo": 19
+        }
+      ]
+    },
+    {
+      "id": "ex-02",
+      "topic": "지역 일자리 사업과 안심순찰 연계, 가석방 없는 무기형과 수용시설 확충",
+      "turns": [
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "잘 설계되면 만 명 이상으로 확대하고 경찰인력 절감 용도로도 활용 가능성 제시",
+          "quote": "이게 잘 설계되면 만 명이 아니라 좀 더 늘릴 수도 있을 것 같고요. 어차피 우리가 국가 일자리 사업을 해야 되기 때문에 경찰의 인력을 좀 절감하는 그런 용도로도 좀 쓸 수 있을 것 같은데요.",
+          "timestamp": 45,
+          "inReplyTo": null
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "2인1조 순찰 중 보조인력을 퇴직경찰·군인 등 지역일자리 인력으로 대체하는 방안 제안",
+          "quote": "최용단계에서 이제 퇴직 경찰이나 군인들 또 경찰 행정학과 졸업생들을 그이 인력을 대치하면",
+          "timestamp": 46,
+          "inReplyTo": 0
+        },
+        {
+          "speakerId": "unknown",
+          "kind": "답변",
+          "summary": "안심순찰 체제 효율적 운용 방안 강구 약속",
+          "quote": "그 안심 순찰할 때를 좀 효율적으로 운용할 수 있는 방안을 강구를 하겠습니다.",
+          "timestamp": 47,
+          "inReplyTo": 1
+        },
+        {
+          "speakerId": "president",
+          "kind": "질문",
+          "summary": "가석방 없는 무기형 도입 시 수감시설 부족 문제 제기",
+          "quote": "그러면 사실은 수용적 저 영향을 좀 확대해야 되지 않나요? 지금 안 그래도 수감 시설이 부족하다는데",
+          "timestamp": 47,
+          "inReplyTo": null
+        },
+        {
+          "speakerId": "unknown",
+          "kind": "답변",
+          "summary": "가석방 없는 무기형 대상자가 많지 않을 것으로 예상",
+          "quote": "대상자가 아주 많을 것 같지는 않기 때문에",
+          "timestamp": 47,
+          "inReplyTo": 3
+        },
+        {
+          "speakerId": "president",
+          "kind": "질문",
+          "summary": "전국 추진 중인 수감시설 추가 건설 계획 및 수용인원 확인",
+          "quote": "다섯 군데를 추가로 된다고. 네 군데. 총 수용 가능 인원은 얼마예요?",
+          "timestamp": 48,
+          "inReplyTo": 4
+        },
+        {
+          "speakerId": "president",
+          "kind": "지시",
+          "summary": "일부 시설은 특별절차로 신속 건설할 것을 지시",
+          "quote": "한두 개 정도는 좀 이렇게 특별 절차에서 신속하게 좀 짓는 방법을 강구해 보십시오.",
+          "timestamp": 48,
+          "inReplyTo": 5
+        },
+        {
+          "speakerId": "president",
+          "kind": "지시",
+          "summary": "위치 선정 후 설계·시공을 초고속으로 진행할 것을 지시",
+          "quote": "위치가 선정이 되면 설계나 뭐 시공이나 이런 것 초스피드로",
+          "timestamp": 48,
+          "inReplyTo": 6
+        }
+      ]
+    },
+    {
+      "id": "ex-03",
+      "topic": "정신질환자 행정입원 제도의 미작동 원인과 개선방안",
+      "turns": [
+        {
+          "speakerId": "president",
+          "kind": "질문",
+          "summary": "자타해 위험 정신질환 의심자 조치가 행정입원인지 확인",
+          "quote": "자자해 또는 타해 위험이 있는 어 정신 질환 의심자에 대한 조치가 그게 그게 그게 행정 이번인가요",
+          "timestamp": 54,
+          "inReplyTo": null
+        },
+        {
+          "speakerId": "unknown",
+          "kind": "답변",
+          "summary": "지방정부 행정입원 명령 제도와 보호자 강제입원 제도 설명",
+          "quote": "지방 정부가 이제 입원을 명령하는 행정 제도가 있고요. 이제 보호자가 강제로 입번",
+          "timestamp": 54,
+          "inReplyTo": 0
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "보호자 미동의 시에도 행정입원이 가능한지, 중간단계 공백 지적",
+          "quote": "근데고 중간 단계 가족들이 안 하려고 하고 거부하거나 원치 않고 사고는 나기 되는데 사고 날 위험이 있다. 그요 중간이 비어 있는데 요걸 메우는게 행정번이지 않습니까?",
+          "timestamp": 54,
+          "inReplyTo": 1
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "행정입원 기피 이유를 고소·고발·민원 부담으로 분석",
+          "quote": "고소 고발하고 민원 들어오고 진정 들어오고 이러니까 귀찮사 안 하려고 그래요.",
+          "timestamp": 55,
+          "inReplyTo": 2
+        },
+        {
+          "speakerId": "president",
+          "kind": "질문",
+          "summary": "미시행 문제 보완 계획 질문",
+          "quote": "근데 이거 어떻게 보완할 겁니까?",
+          "timestamp": 55,
+          "inReplyTo": 3
+        },
+        {
+          "speakerId": "unknown",
+          "kind": "답변",
+          "summary": "공공이송단 도입, 현장요원 면책규정 등 보완방안 설명",
+          "quote": "행정이본이 안 되는 이유를 분석해 봤더니 말씀하신 대로 현장 대응 인력이 소송 부담이 있고 또 이송하는 문제가 있고... 공공 이송단을 도입해서 이송 문제는 해결하고 또 현장 요원들에 대해서는 좀 면책 규정을 법에 근거를 해서 좀 적극적으로 행동을 하게 하고요.",
+          "timestamp": 55,
+          "inReplyTo": 4
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "의사결정 주체와 권한 부재 문제 재지적",
+          "quote": "문제는 이거를 작동하게 하는 그 이전 단계 의사 결정번 결정 대상을 정하고... 그 자치 단체장들이 지금 할 수 없는 구조라니까요.",
+          "timestamp": 59,
+          "inReplyTo": 5
+        },
+        {
+          "speakerId": "unknown",
+          "kind": "답변",
+          "summary": "이송난·진단기관 부족·소송부담 각각 해결 대책 마련",
+          "quote": "그 결정을을 좀 그 소극적으로 하는 이유가... 이송이 어렵고 진단 의료 기간이 부족하고 소송에 대한 부담 요게 그 결정을 미루는 지연시키는 원인이기 때문에 그걸 하나하나 해결을 하겠다라는 걸로 대책이 마련되어 있습니다.",
+          "timestamp": 59,
+          "inReplyTo": 6
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "지자체장 대신 현장 전문가에게 권한 부여 필요성, 일본 사례와 코로나 행정명령 사례 제시",
+          "quote": "법적으로는 지자체장이 결정을 해야 되는데 지자체장은 전문가가 아니니까 현장에서 제대로 된 전문가가 판단을 하고 그 권한이 있어야 되는 거죠.",
+          "timestamp": 60,
+          "inReplyTo": 7
+        },
+        {
+          "speakerId": "unknown",
+          "kind": "보고",
+          "summary": "정신건강센터 종사자가 2004년부터 동결, 확보율 광역 55%·기초 49%에 불과",
+          "quote": "정신건강 센터 종사자가 총원이 2004년부터 지금 딱 동결이 돼 있습니다. 광역 센터 확보율이 55.2%, 기초 센터가 48.79%밖에 안 됩니다.",
+          "timestamp": 62,
+          "inReplyTo": 8
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "법·제도는 갖춰져 있으나 현실에서 작동하지 않는 문제 지적",
+          "quote": "법은 법 제도는 제대로 다 절차장 잘 만들어져 있어요. 문제는 작동을 안 한다는 거죠.",
+          "timestamp": 63,
+          "inReplyTo": 9
+        },
+        {
+          "speakerId": "president",
+          "kind": "지시",
+          "summary": "국민생명안전위원회에서 이 문제를 다룰 것을 지시",
+          "quote": "국민생명 안전 위원회 잘 다루겠습니다.",
+          "timestamp": 64,
+          "inReplyTo": 10
+        },
+        {
+          "speakerId": "president",
+          "kind": "지시",
+          "summary": "복지부·지방정부가 법대로 작동하는 방안을 마련할 것을 지시",
+          "quote": "어쨌든 이 복지부도 그렇고 이게 어떻게 현실적으로 진짜 법대로 작동하게 할 건지를 만들어 내야 돼요.",
+          "timestamp": 64,
+          "inReplyTo": 11
+        },
+        {
+          "speakerId": "mohw-minister",
+          "kind": "답변",
+          "summary": "지방정부 절차를 세분 분석해 원활히 운영되도록 협의하겠다고 답변, 작년 행정입원 약 5천 건 진행",
+          "quote": "지방정부에서 이루어지는 절차를 좀 더 세분에서 분석하고 절차가 원활하게 운영될 수 있게끔 협의하도록 하겠습니다.",
+          "timestamp": 65,
+          "inReplyTo": 12
+        },
+        {
+          "speakerId": "president",
+          "kind": "질문",
+          "summary": "행정입원 신청·승인 건수 통계 부재 지적",
+          "quote": "실제 지금 우리만 행정 위원을 몇 건 신청했고 그중에 몇 건이 행정 위원됐는지 통계가 없습니다.",
+          "timestamp": 65,
+          "inReplyTo": 13
+        },
+        {
+          "speakerId": "mohw-minister",
+          "kind": "보고",
+          "summary": "내년부터 시범사업 지역에서 통계 수집 예정",
+          "quote": "내년부터 시범 사업 지역에서는 하시기로 했는데, 신청이 몇 건이 들어오고 평가를 해서 어떤 상태에 따라서 어떻게 조치했는지 통계가 필요합니다.",
+          "timestamp": 65,
+          "inReplyTo": 14
+        },
+        {
+          "speakerId": "president",
+          "kind": "지시",
+          "summary": "의사결정 과정과 집행 과정을 나눠 지방정부 지침을 명확히 할 것을 지시",
+          "quote": "의사 결정 과정과 집행 과정을 좀 나눠서 세밀하게 그 절차를 좀 분석해서 지방정부 지침을 좀 명확하게 만들겠습니다.",
+          "timestamp": 67,
+          "inReplyTo": 15
+        },
+        {
+          "speakerId": "president",
+          "kind": "질문",
+          "summary": "정신질환 관련 범죄 피해자 460명 중 실제 연관 비중 질문",
+          "quote": "연간 사례 피해자가 몇 명쯤 된다 그랬어요? 460여명. 그중에 하여튼 이런 그와 관계가 있는 이상기 범죄라 그러나?",
+          "timestamp": 68,
+          "inReplyTo": null
+        },
+        {
+          "speakerId": "unknown",
+          "kind": "답변",
+          "summary": "통계 확인 후 보고하겠다고 답변",
+          "quote": "통계를 한번 확인해 보겠습니다.",
+          "timestamp": 68,
+          "inReplyTo": 18
+        },
+        {
+          "speakerId": "mnd-minister",
+          "kind": "발언",
+          "summary": "경찰이 응급입원 전 과정(이송·공공병상 확인 등)에 과도하게 관여, 평균 4시간 반 소요",
+          "quote": "응급 위번을 시키기 위해서 4시간 반이 소요가 됩니다. 관내를 비워야 되고 그로 인해서 취한 공백이 발생하고 합니다.",
+          "timestamp": 68,
+          "inReplyTo": null
+        },
+        {
+          "speakerId": "president",
+          "kind": "질문",
+          "summary": "현재 응급입원 과정에 추가 조치가 필요한지 점검 요청",
+          "quote": "지금은 추가로 뭔 특별한 조치가 필요한지 한번 그 점검을 해 보는데",
+          "timestamp": 69,
+          "inReplyTo": 20
+        },
+        {
+          "speakerId": "mnd-minister",
+          "kind": "발언",
+          "summary": "공공이송단이 현재 구축되어 있지 않음, 합동대응체계 필요성 강조",
+          "quote": "공공 이송단이 지금 많이 구축이 돼 있지는 않죠. 현재는 없습니다.",
+          "timestamp": 70,
+          "inReplyTo": 21
+        },
+        {
+          "speakerId": "mohw-minister",
+          "kind": "보고",
+          "summary": "내년 4개 시도 공공이송단 도입 예산 확보, 신속 확대 계획",
+          "quote": "내년에네 개 시도를 도입하는 예산을 확보해 놓은 상황이어서요. 네 개 시도를 해보고 신속하게 확대하는 걸로 하고 있습니다.",
+          "timestamp": 70,
+          "inReplyTo": 22
+        },
+        {
+          "speakerId": "president",
+          "kind": "질문",
+          "summary": "경기도 공공이송단 운영 사례 여부 확인",
+          "quote": "경기도에서 그 만들어서 운영하지 않았나요?",
+          "timestamp": 70,
+          "inReplyTo": 23
+        },
+        {
+          "speakerId": "mohw-minister",
+          "kind": "답변",
+          "summary": "현재 공식적으로 운영 사례 없음",
+          "quote": "어, 현재는 공식적으로는 없는 상황입니다.",
+          "timestamp": 70,
+          "inReplyTo": 24
+        },
+        {
+          "speakerId": "president",
+          "kind": "지시",
+          "summary": "최소한 광역(도) 단위에서 상시 운영하는 공공이송단 구축 지시",
+          "quote": "그 최대한 최소한 그 도단위 광역 단위로는 그 상시되기 하는",
+          "timestamp": 70,
+          "inReplyTo": 25
+        },
+        {
+          "speakerId": "president",
+          "kind": "지시",
+          "summary": "현재 방치된 영역이므로 공공이송단을 신속히 추진할 것을 지시",
+          "quote": "좀 신속하게 해야 될 것 같네요. 지금 너무 많이 방치된 영역이라",
+          "timestamp": 70,
+          "inReplyTo": 26
+        },
+        {
+          "speakerId": "data-minister",
+          "kind": "발언",
+          "summary": "현장 경험상 가족의 현실 부정이 치료 시기를 놓치게 함, 행정입원 전 보호의무자 책임 부여 필요",
+          "quote": "법과 절차에 의한 행정 입원 전에 보호의무자들에게 어떻게 이 부분을 좀 더 어 책임을 줄 것인지 이것도 우리의 고민 영역이어야 한다 생각입니다.",
+          "timestamp": 73,
+          "inReplyTo": null
+        },
+        {
+          "speakerId": "data-minister",
+          "kind": "요청",
+          "summary": "생명안전위·복지부·지방정부 협의 시 보호의무자 책임 대책도 함께 강구할 것을 요청",
+          "quote": "그런 부분까지 향후 우리원회와 복지부하고 지방정부가 상의할 때 대책을 같이 좀 강고해 주시면 좋겠습니다.",
+          "timestamp": 74,
+          "inReplyTo": 28
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "건강보험 건강검진 시 정신건강 선별 1차 진단 도입 제안",
+          "quote": "전국민 우리가 건강보험 인연에 한 번씩 받고 있는데 그때... 이런 정신건에 관한 부분을 의료진이 좀 진단을 일차로 하면 어떨까 생각이 듭니다.",
+          "timestamp": 74,
+          "inReplyTo": null
+        },
+        {
+          "speakerId": "mohw-minister",
+          "kind": "답변",
+          "summary": "현재 20세 이상 대상 우울증·조기정신증 선별검사 시행 중, 20~34세는 2년 간격 조기발견",
+          "quote": "현재 국가 건강 검진 20세 이상에 대해서는 우울증과 조기 정신증에 대한 선별 검사를 진행을 하고 있습니다.",
+          "timestamp": 74,
+          "inReplyTo": 30
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "선별검사 후 정확한 진단 연계와 사후관리 강화 중요성 강조",
+          "quote": "여기서 조금 위험이 있는 사람들은 이제 정신가적인 진료를 통해서 정확한 진단을 받도록 연기하는 부분도 중요해서요.",
+          "timestamp": 74,
+          "inReplyTo": 31
+        },
+        {
+          "speakerId": "mohw-minister",
+          "kind": "답변",
+          "summary": "사후관리 강화 필요성 인정",
+          "quote": "현재 국가 건강 검지대 항목은 포함되어 있고 사후 관리를 좀 더 강화하는 것은 필요합니다.",
+          "timestamp": 74,
+          "inReplyTo": 32
+        },
+        {
+          "speakerId": "president",
+          "kind": "지시",
+          "summary": "신속히 점검·보완하도록 지시",
+          "quote": "네. 그러면 신속하게 좀 점검을 해서 보완하도록 하겠습니다.",
+          "timestamp": 75,
+          "inReplyTo": 33
+        }
+      ]
+    },
+    {
+      "id": "ex-04",
+      "topic": "모두의 AI 출시 일정 및 독자 AI 모델 전략",
+      "turns": [
+        {
+          "speakerId": "president",
+          "kind": "질문",
+          "summary": "11월부터 서비스 시작 예정이었던 상황 확인",
+          "quote": "서비스가 11월부터 시작될 거라고 그랬어요. 일부",
+          "timestamp": 4905,
+          "inReplyTo": null
+        },
+        {
+          "speakerId": "msit-minister",
+          "kind": "답변",
+          "summary": "일부 서비스는 이미 시작, 다음 달 모두의 AI로 통합 제공 예정",
+          "quote": "지금 이미 시작이 되고 있습니다. 그 매달 이제 서비스가 나오고 있고요. 말씀드린 것은 다음 달에 이제 모드 AI를 통해서 또 통합적으로 제공이 됩니다.",
+          "timestamp": 4910,
+          "inReplyTo": 0
+        },
+        {
+          "speakerId": "president",
+          "kind": "추가질문",
+          "summary": "현재가 12월인데 '다음 달'이 맞는지 확인",
+          "quote": "이번 달이 12월인데",
+          "timestamp": 4920,
+          "inReplyTo": 1
+        },
+        {
+          "speakerId": "msit-minister",
+          "kind": "답변",
+          "summary": "12월 중순 출시, 외산 대비 고수준 서비스 제공 예정",
+          "quote": "12월 중순에 출시됐을 때 국민들께서 지금 외산 서비스 대비해서 굉장히 수준 높은 AI 서비스를 이용하실 수 있게 됩니다.",
+          "timestamp": 4930,
+          "inReplyTo": 2
+        },
+        {
+          "speakerId": "president",
+          "kind": "질문",
+          "summary": "이용자 제한 여부 확인",
+          "quote": "그거는 이용자는 제한을 합니까? 아니면 원하는 사람은 다 할 수 있습니까?",
+          "timestamp": 4960,
+          "inReplyTo": 3
+        },
+        {
+          "speakerId": "msit-minister",
+          "kind": "답변",
+          "summary": "전국민 누구나 사용 가능, 현재 베타테스트 중",
+          "quote": "전국민이 대한민국 국민이라면 누구나 사용하실 수 있습니다.",
+          "timestamp": 4980,
+          "inReplyTo": 4
+        },
+        {
+          "speakerId": "president",
+          "kind": "질문",
+          "summary": "독자 AI 모델 개발 목표 확인",
+          "quote": "독자 AI 모델을 만드는 거죠.",
+          "timestamp": 5035,
+          "inReplyTo": 5
+        },
+        {
+          "speakerId": "msit-minister",
+          "kind": "답변",
+          "summary": "산업·공공·모두의 AI 활용 및 외산 차단 위험 대비 목적",
+          "quote": "독자 AI 모델을 만들어서 산업 AI, 공공 AI 그리고 이런 모두의 AI 활용하기 위함이었습니다.",
+          "timestamp": 5035,
+          "inReplyTo": 6
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "국민 선택을 받으려면 신뢰·성능·메리트가 필요함을 강조",
+          "quote": "신뢰가 있어야 될 거 아니에요? 일단은 알려야 될 테고 두 번째 써 봤더니 괜찮더라 해야 되고... 상당한 성능이 보장돼야 되고 메리트가 있어야 되겠죠.",
+          "timestamp": 5065,
+          "inReplyTo": 7
+        },
+        {
+          "speakerId": "msit-minister",
+          "kind": "답변",
+          "summary": "위치 인식 등 국내 공공·통신 서비스 연계 강점 설명",
+          "quote": "내가 어디에 위치해 있는지도 알아서 인식하고 통신 서비스하고도 연결이 됩니다.",
+          "timestamp": 5100,
+          "inReplyTo": 8
+        }
+      ]
+    },
+    {
+      "id": "ex-05",
+      "topic": "모두의 AI 이용 인센티브: 데이터 배당·토큰경제·마일리지",
+      "turns": [
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "많이 쓸수록 똑똑해지므로 데이터 배당 개념 제안",
+          "quote": "많이 쓰면 많이 쓸수록 똑똑해지는 거잖아요. 그 데이터 배당을 해 주는게 어떨까? 많이 쓰면 혜택을 더 드리는 거죠. 경제적 혜택을",
+          "timestamp": 5190,
+          "inReplyTo": null
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "AI 사용 토큰에 경제적 가치를 부여하는 토큰 경제 구상 제시",
+          "quote": "AI를 사용하는 토큰이 국민들께서 소비하기도 하고 많이 쓰시면서 또 토큰 관련이 생산을 하게... 그 데이터 그니까 컨텐츠를 생산하게 됩니다.",
+          "timestamp": 5230,
+          "inReplyTo": 0
+        },
+        {
+          "speakerId": "msit-minister",
+          "kind": "답변",
+          "summary": "토큰에 경제적 가치 부여 및 사용자·콘텐츠 생산자 혜택 차등 가능성 인정",
+          "quote": "토큰에 경제적 가치를 저희가 부여해서 얼마만큼 쓰셨을 때 그러면 거기에 대한 어떤 특혜를 드릴 수도 있겠고",
+          "timestamp": 5280,
+          "inReplyTo": 1
+        },
+        {
+          "speakerId": "osc-minister",
+          "kind": "발언",
+          "summary": "사용량에 따라 토큰·상품권으로 전환하는 마일리지 제도 제안",
+          "quote": "마일리지 제도를 만들면 좋을 것 같습니다. 그러니까 쓰는 만큼의 마일리지를 쌓았다가 일정한 마일리지가 도달하면 그걸로 토큰을 준다든지 뭐 상품권을 준다든지 하는 제도를 하면 어떨까 싶습니다.",
+          "timestamp": 5415,
+          "inReplyTo": 2
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "무료는 공짜가 아니라 세금 환원이라는 점, 경쟁 요소 도입 강조",
+          "quote": "국민들이 나 다 낸 세금이에요. 자기가 낸 걸 돌려받는 건데 그건 공짜가 아니죠.",
+          "timestamp": 715,
+          "inReplyTo": null
+        },
+        {
+          "speakerId": "kcc-chairman",
+          "kind": "답변",
+          "summary": "쿠폰 발상을 추진 중인 미디어 바우처 제도와 결합 가능",
+          "quote": "국민들이 미디어를 선택할 수 있게 하는 것이고 AI를 비롯한 다양한 서비스들에 사용할 수 있는 바우처를 제공을 해 주고",
+          "timestamp": 760,
+          "inReplyTo": 4
+        },
+        {
+          "speakerId": "president",
+          "kind": "지시",
+          "summary": "경쟁 요소를 살려 혜택을 설계하도록 고민할 것을 지시",
+          "quote": "경쟁 요소를 살려 놓을 필요가 있겠다. 그것도 한번 고민을 해 주세요.",
+          "timestamp": 815,
+          "inReplyTo": 5
+        },
+        {
+          "speakerId": "data-minister",
+          "kind": "답변",
+          "summary": "현재 시범사업 추진 중, 다수 기업 컨소시엄 참여",
+          "quote": "세계 컨소시엄이 그 세계 기업만 들어온게 아니라 그 기업별로 컨소시엄 별로 많은 기업들이 들어와 있습니다.",
+          "timestamp": 830,
+          "inReplyTo": 6
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "국가 AI 모델 학습 시 포인트를 지급해 지역화폐로 전환하는 방안 제안",
+          "quote": "모두의 AI를 활용해서 공부를 하면 저걸 포인트를 주는 거죠... 그럼 그걸 가지고 지역 화폐로 바꿔 쓸 수 있게 하든지.",
+          "timestamp": 1160,
+          "inReplyTo": null
+        },
+        {
+          "speakerId": "data-minister",
+          "kind": "답변",
+          "summary": "학생층이 AI를 가장 많이 쓰므로 해당 아이디어 시행 검토",
+          "quote": "말씀 주신 그 아이디어를 한번 해보도록 하겠습니다.",
+          "timestamp": 1265,
+          "inReplyTo": 8
+        }
+      ]
+    },
+    {
+      "id": "ex-06",
+      "topic": "정부24 혜택 자동신청 서비스 현황 질의",
+      "turns": [
+        {
+          "speakerId": "president",
+          "kind": "질문",
+          "summary": "자동 신청 서비스 추진 시기 질문",
+          "quote": "이거 언제쯤 한다고요?",
+          "timestamp": 1750,
+          "inReplyTo": null
+        },
+        {
+          "speakerId": "mois-minister",
+          "kind": "답변",
+          "summary": "일부 서비스는 이미 시작, 전체 구축에는 시간 소요",
+          "quote": "아 지금 이미이 서비스는 시작이 됐고요.",
+          "timestamp": 1753,
+          "inReplyTo": 0
+        },
+        {
+          "speakerId": "president",
+          "kind": "추가질문",
+          "summary": "현재 혜택 알림·자동신청이 실제 이루어지고 있는지 재확인",
+          "quote": "하고 있다는 거예요, 안 하고 있다는 거예요? 그니까 통합서비스가 그니까 혜택 알림가 이루어지고 있고 있으냐고",
+          "timestamp": 1808,
+          "inReplyTo": 1
+        },
+        {
+          "speakerId": "mois-minister",
+          "kind": "답변",
+          "summary": "혜택 알림·자동지급 일부 진행 중, 전체 서비스 구축은 시간 필요",
+          "quote": "혜택 알림가 이루어지고 있고요. 또 신청 없이 혜택이 주어지는 것도 어이 저 진행이 되고 있는데요. 모든 서비스를 다 장착하는 데에 다수간의 시간이",
+          "timestamp": 1817,
+          "inReplyTo": 2
+        },
+        {
+          "speakerId": "president",
+          "kind": "추가질문",
+          "summary": "정부 정책을 AI에 학습시키면 왜 동시 연계가 안 되고 시스템별로 분리되어 있는지 질문",
+          "quote": "그 나는 약간 그게 이해가 안 되는데 예를 들면 정부 정책의 세무 내용들을 전부 인공지능에다가 노출해서 학습을 시키고 그러면 동시에 다 답변이 연계해야 되는 대로 남아 있습니다. 따로 따로 따로",
+          "timestamp": 1828,
+          "inReplyTo": 3
+        },
+        {
+          "speakerId": "mois-minister",
+          "kind": "답변",
+          "summary": "일부는 법률 정비, 정보 유통 제약이 필요",
+          "quote": "경우에 따라서는 법률적인 정비도 필요한 부분이 있습니다.",
+          "timestamp": 1902,
+          "inReplyTo": 4
+        },
+        {
+          "speakerId": "president",
+          "kind": "추가질문",
+          "summary": "정보 유통 제약의 구체적 내용 질문",
+          "quote": "칸을 못 넘게 돼 있는게 뭐예요?",
+          "timestamp": 1913,
+          "inReplyTo": 5
+        },
+        {
+          "speakerId": "pipc-chairman",
+          "kind": "발언",
+          "summary": "소관 법령에 따라 목적 외 사용 시 별도 법률 근거 필요성 설명",
+          "quote": "결국은 이제 별도의 법률 근거가 필요할 수도 있습니다.",
+          "timestamp": 1943,
+          "inReplyTo": 6
+        },
+        {
+          "speakerId": "pipc-chairman",
+          "kind": "지시",
+          "summary": "AI 기반 맞춤·예측·통합연계 안건의 법적 근거 충분성을 점검해달라고 요청",
+          "quote": "그래서 그걸 꼭 좀 한번 충분한지 살펴봐 주시라는 좀 부탁을 드리고 특히 개인 정보나 민감 정보 중에서 이런게 많이 있을 수 있어서요.",
+          "timestamp": 1966,
+          "inReplyTo": 7
+        },
+        {
+          "speakerId": "president",
+          "kind": "질문",
+          "summary": "정부 정책 자체에는 개인정보가 없는데 왜 학습·제공이 제한되는지 질문",
+          "quote": "정부 정책이라고 하는 것 자체는 개인 정보가 들어 있을 리가 없는데 근데 그게 왜 정보 제공이나 학습이 제한되는 거죠?",
+          "timestamp": 121,
+          "inReplyTo": null
+        },
+        {
+          "speakerId": "data-minister",
+          "kind": "답변",
+          "summary": "정책 서비스 자체는 개인정보가 없고 메타데이터만으로 검색 가능함을 설명",
+          "quote": "정부 정책들 개별 서비스는 정부 정책이잖아요. 그 자체에는 개인 정보가 없습니다. 메타데이터만 DB로 구축해서 검색하면 정부가 하는 서비스를 검색할 수가 있습니다.",
+          "timestamp": 122,
+          "inReplyTo": 9
+        },
+        {
+          "speakerId": "data-minister",
+          "kind": "보고",
+          "summary": "열흘 전 총리 보고 완료, 행안부와 실무협의 진행 중",
+          "quote": "열흘 전에 저희가 한번 방안을 말해서 총리님께 한번 보고를 드린 적이 있고 지금 실현한 방법에 대해서 행안부랑 실무 지금 협의가 진행 중에 있다는 말씀 드리겠습니다.",
+          "timestamp": 122,
+          "inReplyTo": 10
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "소통 문제가 있는 것으로 보인다고 지적",
+          "quote": "저는 약간 이해가 안 됐는데 뭔가 소통에 문제가 있는 모양이",
+          "timestamp": 122,
+          "inReplyTo": 11
+        },
+        {
+          "speakerId": "data-minister",
+          "kind": "보고",
+          "summary": "정부24 미등록 혜택이 지방정부 포함 약 5천 종, 등록은 900여 종",
+          "quote": "실제로는 한 지방정부까지 하면 한 5천종 정도가 아직 등록이 안 돼 있는 것이 있습니다. 이제 등록돼 있는게 900여종이라고 말씀드렸고요.",
+          "timestamp": 123,
+          "inReplyTo": 12
+        },
+        {
+          "speakerId": "president",
+          "kind": "질문",
+          "summary": "공개된 자료는 AI가 모두 읽을 수 있으므로 혜택 안내 자체는 모두 가능하지 않은지 질문",
+          "quote": "어딘가의 자료가 공개가 돼 있기만 하면 인공지능이 그걸 다 읽는 건 아무 지장이 없잖아요.",
+          "timestamp": 124,
+          "inReplyTo": 13
+        },
+        {
+          "speakerId": "data-minister",
+          "kind": "답변",
+          "summary": "혜택 안내는 가능하나 자동신청 대행은 전체 시스템 연결이 필요함을 설명",
+          "quote": "신청을 대신해 줄 거냐, 자동 신청 해 줄 거냐, 그거만 안 된다. 다 하려면 연결이 다 돼야 된다는 거.",
+          "timestamp": 124,
+          "inReplyTo": 14
+        },
+        {
+          "speakerId": "data-minister",
+          "kind": "보고",
+          "summary": "정부 정책 1900종이 인터넷에 공개돼 있으나 종류가 많아 정확 검색이 어려워 메타데이터 DB화 필요",
+          "quote": "1900종의 서비스가 인터넷에 다 떠 있습니다. 하지만 너무도 다양하게 많기 때문에 정확한 검색이 안 되는 겁니다.",
+          "timestamp": 125,
+          "inReplyTo": 15
+        }
+      ]
+    },
+    {
+      "id": "ex-07",
+      "topic": "등기부 공개 요청과 부동산 데이터 공개 확대",
+      "turns": [
+        {
+          "speakerId": "osc-minister",
+          "kind": "보고",
+          "summary": "국민의견으로 인터넷 등기소 통합 공개 요청 소개",
+          "quote": "폰 노인 님은 해킹 대비는 제대로 되어 있나요? 대부분 인터넷 등기소도 꼭 통합 부탁드립니다.",
+          "timestamp": 130,
+          "inReplyTo": null
+        },
+        {
+          "speakerId": "osc-minister",
+          "kind": "발언",
+          "summary": "대법원 등기소가 수수료 때문에 통합공개를 하지 않는 현황 설명",
+          "quote": "대법원 등기소는 인터넷 검색할 때 돈 받죠. 그 수수료 때문에 공개를 안 하는",
+          "timestamp": 131,
+          "inReplyTo": 0
+        },
+        {
+          "speakerId": "president",
+          "kind": "질문",
+          "summary": "사법부의 공개 의지 부재 여부 질문",
+          "quote": "우리 뭐이 사법부라서 아는 분이 없나 보죠.",
+          "timestamp": 131,
+          "inReplyTo": 1
+        },
+        {
+          "speakerId": "unknown",
+          "kind": "발언",
+          "summary": "등기부 발급·열람 시 수수료(700원 등)가 부과됨을 설명",
+          "quote": "실제로 발급 받을 때만 돈을 받고, 열람할 때도 예 700원인가",
+          "timestamp": 131,
+          "inReplyTo": 2
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "등기는 공시 목적이며 수수료는 실비 보전 성격임을 설명",
+          "quote": "등기는 공시를 위해서 있는 건데 그죠 국민들한테 보여 주려고 있는 제도인데 수수료를 받는 거는 그걸 떼 줄 때 실제 비용이 되니까",
+          "timestamp": 131,
+          "inReplyTo": 3
+        },
+        {
+          "speakerId": "president",
+          "kind": "질문",
+          "summary": "인터넷·AI로 부동산 통계를 뽑지 못하는 이유 질문",
+          "quote": "어느 지역에 무슨 부동산 통계 내가 다 뽑아 봐야지. 이게 지금 안 되잖아요.",
+          "timestamp": 132,
+          "inReplyTo": 4
+        },
+        {
+          "speakerId": "president",
+          "kind": "지시",
+          "summary": "등기부 공개 제한의 법적 근거를 점검할 것을 지시",
+          "quote": "이거 누가 한번 점검 한번 해 주세요.",
+          "timestamp": 132,
+          "inReplyTo": 5
+        },
+        {
+          "speakerId": "president",
+          "kind": "발언",
+          "summary": "토지·건물 등기부는 공개 목적 국가문서이므로 통합조회 제한이 이상하다고 지적",
+          "quote": "토지 등기부, 건물 등기부는 보라고 공개하는게 공개 목적으로 만든 국가 문서인데 지금이 온 인공지능 디지털 시대에 하나만 찍어 가지고 그것만 볼 수 있다. 이거 이상한 거 같아요.",
+          "timestamp": 132,
+          "inReplyTo": 6
+        },
+        {
+          "speakerId": "data-minister",
+          "kind": "답변",
+          "summary": "작년부터 법원 등기데이터·국토부 데이터 연계로 전세사기 방지 시스템 구축, 의지만 있으면 가능함을 설명",
+          "quote": "저희가 이제 작년부터 법원의 이제 등기 데이터하고 국토부의 이제 데이터를 합쳐서 전세사기 방지하는 시스템을 이제 만들어 왔고요.",
+          "timestamp": 132,
+          "inReplyTo": 7
+        },
+        {
+          "speakerId": "president",
+          "kind": "지시",
+          "summary": "법원 예산 지원과 함께 일반 국민 대상 전면 공개 추진 지시",
+          "quote": "법원의 예산에 혹시 문제가 있으면 예산은 지원해 주면 될 거 같고요. 일반 국민들한테는 다 공개를 해 가지고 부동산 관련 통계도 쉽게 인공지능으로 확인할 수 있게 이렇게 하는게 맞을 것 같아요.",
+          "timestamp": 133,
+          "inReplyTo": 8
+        },
+        {
+          "speakerId": "data-minister",
+          "kind": "답변",
+          "summary": "등기부 공개 방향으로 추진하겠다고 답변",
+          "quote": "그렇게 추진하겠습니다.",
+          "timestamp": 133,
+          "inReplyTo": 9
+        }
+      ]
+    }
+  ],
+  "directives": [
+    {
+      "id": "dir-2026-12-01-01",
+      "from": "president",
+      "to": [
+        "osc-minister",
+        "mois-minister",
+        "mohw-minister",
+        "knpa-commissioner"
+      ],
+      "content": "지역 사회와 연계한 안심 순찰대 신설, 귀가 동행 서비스 전국 확대, 이상동기 범죄 예방을 위한 정신건강 지원체계 구축을 서두를 것",
+      "timestamp": 975,
+      "tags": [
+        "치안"
+      ],
+      "status": "issued",
+      "followUps": []
+    },
+    {
+      "id": "dir-2026-12-01-02",
+      "from": "president",
+      "to": [
+        "moj-minister",
+        "osc-minister"
+      ],
+      "content": "가해자와 피해자의 실질적 분리, 피해자 법률 지원과 보호 조치 강화를 가용 수단을 총동원해 신속히 추진할 것",
+      "timestamp": 989,
+      "tags": [
+        "피해자보호"
+      ],
+      "status": "issued",
+      "followUps": []
+    },
+    {
+      "id": "dir-2026-12-01-03",
+      "from": "president",
+      "to": [
+        "moj-minister"
+      ],
+      "content": "가정폭력 범죄 반의사불벌 적용 배제, 흉악범 연구 격리를 위한 가석방 없는 무기형 도입을 신속히 추진할 것",
+      "timestamp": 1005,
+      "tags": [
+        "형사정책"
+      ],
+      "status": "issued",
+      "followUps": []
+    },
+    {
+      "id": "dir-2026-12-01-04",
+      "from": "president",
+      "to": [
+        "moj-minister",
+        "knpa-commissioner"
+      ],
+      "content": "마약 범죄의 국내 밀반입·제조·유통·판매 모든 경로를 철저히 차단하고 불법 수익을 끝까지 추적해 환수할 것",
+      "timestamp": 1025,
+      "tags": [
+        "마약대응"
+      ],
+      "status": "issued",
+      "followUps": []
+    },
+    {
+      "id": "dir-2026-12-01-05",
+      "from": "president",
+      "to": [
+        "moj-minister"
+      ],
+      "content": "가석방 없는 무기형 도입에 대비해 수용시설 확충 속도를 높이고, 일부는 특별절차로 신속 건설하며 설계·시공을 초스피드로 진행할 것",
+      "timestamp": 48,
+      "tags": [
+        "교정행정"
+      ],
+      "status": "issued",
+      "followUps": []
+    },
+    {
+      "id": "dir-2026-12-01-06",
+      "from": "president",
+      "to": [
+        "mohw-minister"
+      ],
+      "content": "최소한 광역(도) 단위에서 상시 운영하는 공공 이송단을 신속히 구축할 것",
+      "timestamp": 70,
+      "tags": [
+        "정신건강"
+      ],
+      "status": "issued",
+      "followUps": []
+    },
+    {
+      "id": "dir-2026-12-01-07",
+      "from": "president",
+      "to": [
+        "mohw-minister",
+        "mois-minister"
+      ],
+      "content": "행정입원의 의사결정 과정과 집행 과정을 나누어 세밀히 분석하고, 지방정부 지침을 명확히 만들 것",
+      "timestamp": 67,
+      "tags": [
+        "정신건강",
+        "행정입원"
+      ],
+      "status": "issued",
+      "followUps": []
+    },
+    {
+      "id": "dir-2026-12-01-08",
+      "from": "president",
+      "to": [
+        "mohw-minister"
+      ],
+      "content": "건강검진 정신건강 선별 이후 사후관리 체계를 신속히 점검·보완할 것",
+      "timestamp": 75,
+      "tags": [
+        "정신건강"
+      ],
+      "status": "issued",
+      "followUps": []
+    },
+    {
+      "id": "dir-2026-12-01-09",
+      "from": "president",
+      "to": [
+        "msit-minister",
+        "data-minister"
+      ],
+      "content": "모두의 AI 이용에 완전 무료가 아닌, 국민 부담 없이도 가치가 느껴지는 인센티브(쿠폰·바우처 등) 방식을 강구하고 경쟁 요소를 살릴 것",
+      "timestamp": 673,
+      "tags": [
+        "AI예산",
+        "데이터거버넌스"
+      ],
+      "status": "issued",
+      "followUps": []
+    },
+    {
+      "id": "dir-2026-12-01-10",
+      "from": "president",
+      "to": [
+        "data-minister",
+        "pipc-chairman"
+      ],
+      "content": "AI가 자동으로 혜택을 찾아 신청·결정할 경우 국민에게 거부권과 설명요구권을 보장하는 방안을 고려할 것",
+      "timestamp": 120,
+      "tags": [
+        "AI기본법",
+        "규제"
+      ],
+      "status": "issued",
+      "followUps": []
+    },
+    {
+      "id": "dir-2026-12-01-11",
+      "from": "president",
+      "to": [
+        "data-minister",
+        "molegis-minister"
+      ],
+      "content": "토지·건물 등기부를 국민에게 전면 공개하고 부동산 통계를 AI로 쉽게 확인할 수 있도록 하되, 법원 예산 문제는 정부가 지원할 것",
+      "timestamp": 133,
+      "tags": [
+        "공공데이터",
+        "데이터거버넌스"
+      ],
+      "status": "issued",
+      "followUps": []
+    },
+    {
+      "id": "dir-2026-12-01-12",
+      "from": "president",
+      "to": [
+        "moef-minister"
+      ],
+      "content": "금리 인상에 따른 민생 경제 어려움을 덜기 위해 경제지표와 체감경기 간 간극을 좁히는 데 국가 정책 역량을 총집중할 것",
+      "timestamp": 1246,
+      "tags": [
+        "경제정책"
+      ],
+      "status": "issued",
+      "followUps": []
+    },
+    {
+      "id": "dir-2026-12-01-13",
+      "from": "president",
+      "to": [
+        "moef-minister",
+        "mois-minister"
+      ],
+      "content": "고금리가 내수에 미칠 부정적 파장 최소화를 위한 과감한 대책을 강구하고, 취약차주 금융 부담 완화 및 사회안전망을 더욱 촘촘히 구축할 것",
+      "timestamp": 1257,
+      "tags": [
+        "경제정책"
+      ],
+      "status": "issued",
+      "followUps": []
+    },
+    {
+      "id": "dir-2026-12-01-14",
+      "from": "president",
+      "to": [
+        "mofa-minister",
+        "oka-commissioner"
+      ],
+      "content": "전 세계 재외공관이 현지 국민·동포·기업의 권익과 안전을 지키는 24시간 종합 지원 플랫폼이 되어야 한다",
+      "timestamp": 1179,
+      "tags": [
+        "외교"
+      ],
+      "status": "issued",
+      "followUps": []
+    }
+  ],
+  "aiDataPolicy": [
+    {
+      "topic": "공공 AI 민생 프로젝트",
+      "speakerId": "msit-minister",
+      "summary": "생활·생업·안전·행정 4대 분야에서 올해 31개, 내년 15개 등 46개 AI 국민 서비스 순차 도입",
+      "quote": "생활, 생업, 안전, 행정의 네 가지 분야에서 올해 31개, 내년 15개의 서비스를 선보입니다.",
+      "timestamp": 4650,
+      "tags": [
+        "AI예산",
+        "공공데이터"
+      ]
+    },
+    {
+      "topic": "모두의 AI 플랫폼",
+      "speakerId": "msit-minister",
+      "summary": "12월 중순 '모두의 AI' 출시, 궁극적으로 에이전트 AI 서비스로 발전시킬 계획",
+      "quote": "12월 출시 예정인 모두의 AI에 부처별 AI 서비스를 연계하고 궁극적으로는 국민이 직접 찾지 않으셔도 AI가 필요한 서비스를 먼저 알려주고 제공하는 에이전트 AI 서비스로 발전시켜 나가겠습니다.",
+      "timestamp": 4845,
+      "tags": [
+        "AI인프라"
+      ]
+    },
+    {
+      "topic": "독자 AI 모델 전략",
+      "speakerId": "president",
+      "summary": "미·중에 이어 독자 AI 모델을 국가 단위로 구축·운영하는 것은 세계적으로 희귀한 시도임을 강조",
+      "quote": "전 세계에 사실은 이런 독자적인 모델을 구축하는 데가 미국, 중국 배우는 대한민국이 거의 유일하지 않아요.",
+      "timestamp": 5340,
+      "tags": [
+        "AI인프라",
+        "AI예산"
+      ]
+    },
+    {
+      "topic": "데이터 배당·토큰경제",
+      "speakerId": "president",
+      "summary": "AI 다량 이용자에게 데이터 배당 및 토큰 경제적 가치 부여 방안 제시",
+      "quote": "많이 쓰면 많이 쓸수록 똑똑해지는 거잖아요. 그 데이터 배당을 해 주는게 어떨까? 많이 쓰면 혜택을 더 드리는 거죠.",
+      "timestamp": 5190,
+      "tags": [
+        "데이터산업",
+        "AI예산"
+      ]
+    },
+    {
+      "topic": "AI 이용 마일리지 제도",
+      "speakerId": "osc-minister",
+      "summary": "AI 사용량에 따라 토큰·상품권으로 전환하는 마일리지 제도 제안",
+      "quote": "마일리지 제도를 만들면 좋을 것 같습니다. 그러니까 쓰는 만큼의 마일리지를 쌓았다가 일정한 마일리지가 도달하면 그걸로 토큰을 준다든지 뭐 상품권을 준다든지 하는 제도를 하면 어떨까 싶습니다.",
+      "timestamp": 5415,
+      "tags": [
+        "AI예산"
+      ]
+    },
+    {
+      "topic": "개인정보·데이터주권",
+      "speakerId": "pipc-chairman",
+      "summary": "국내 AI 모델 사용 시 프롬프트 보관·학습 활용 여부를 개인정보 처리방침으로 확인 가능하며, 국민 데이터를 국가가 관리·활용해야 함을 강조",
+      "quote": "우리 데이터는 우리가 관리한다, 우리가 활용한다. 근데 그 점이 반드시 보장이 돼야 되는데 그러려면 많이 써야 되거든요.",
+      "timestamp": 600,
+      "tags": [
+        "데이터거버넌스",
+        "규제"
+      ]
+    },
+    {
+      "topic": "독자 AI 성능",
+      "speakerId": "data-minister",
+      "summary": "국내 AI 모델이 외산 유료 버전 대비 90% 이상 성능에 도달, 국민 무료 이용 가능",
+      "quote": "지금 그 유료 버전에 뭐 거의 90% 이상의 성능을 지금 도달을 했습니다.",
+      "timestamp": 625,
+      "tags": [
+        "AI인프라"
+      ]
+    },
+    {
+      "topic": "AI 풀스택 해외수출",
+      "speakerId": "president",
+      "summary": "국내 AI 풀스택 시스템을 해외에 패키지로 수출할 수 있는 기회를 강조, 해외 정상들의 높은 관심 언급",
+      "quote": "우리 대한민국에서 잘 갖춰 갖추면 이제 소위 AI 풀스택이라고 하는게 가능해지잖아요. 이거를 예를 들면 해외에 통제로 팔 수도 있어요.",
+      "timestamp": 930,
+      "tags": [
+        "AI인프라",
+        "데이터산업"
+      ]
+    },
+    {
+      "topic": "AI 부작용 대비",
+      "speakerId": "kcc-chairman",
+      "summary": "AI의 혜택뿐 아니라 부작용 대비와 미디어 리터러시 교육 병행 필요성 강조",
+      "quote": "AI를 이용해서 잘 이용할 수 있도록 해야 되기 때문에 잘못 이용하게 되면 오히려 어 국가 시스템을 이용해서 사회적 해가 더 커질 수 있는 그런 위험성을 가지고 있습니다.",
+      "timestamp": 1115,
+      "tags": [
+        "규제",
+        "인재양성"
+      ]
+    },
+    {
+      "topic": "국민 AI 리터러시",
+      "speakerId": "president",
+      "summary": "AI 활용 역량 미비 시 도태 우려, 학습 시 포인트 지급 등 평생학습 지원 방안 구상",
+      "quote": "인공지능 시대에 인공지능을 활용할 역량을 못 받치면 정말 도태되는 수가 있어요.",
+      "timestamp": 1185,
+      "tags": [
+        "인재양성"
+      ]
+    },
+    {
+      "topic": "정부24 혜택 통합·자동신청",
+      "speakerId": "mois-minister",
+      "summary": "정부24에서 모든 혜택을 AI로 확인·안내하고, 자격요건 충족 시 자동 신청되는 서비스를 19개 지방정부 혜택부터 시범 도입",
+      "quote": "또 자동 신청도 시작합니다. 오늘부터 임신 출산, 전입 관련 지원금 등 19개 지방정부 혜택에 시범 도입하고 앞으로 어 혼인 지원금 등 전국 혜택으로 확대해 나가겠습니다.",
+      "timestamp": 1555,
+      "tags": [
+        "공공데이터",
+        "데이터거버넌스"
+      ]
+    },
+    {
+      "topic": "혜택 정보 메타데이터화",
+      "speakerId": "data-minister",
+      "summary": "정부 정책 1900종이 공개돼 있으나 검색 정확도를 위해 메타데이터 DB화 필요, 미등록 혜택은 약 5천종",
+      "quote": "메타데이터를 DB로 하면 간략하게 검색이 가능합니다. 그래서 정확성이 올라갑니다.",
+      "timestamp": 125,
+      "tags": [
+        "공공데이터",
+        "데이터거버넌스"
+      ]
+    },
+    {
+      "topic": "AI 자동결정과 국민 권리",
+      "speakerId": "president",
+      "summary": "AI의 자동 신청·결정 서비스 확대 시 국민의 거부권·설명요구권 보장을 고려할 것을 지시",
+      "quote": "AI가 찾아내는 서비스까지 할 때는 거부권이나 설명 요구권 같은 것도 국민에게 보장해 주는 것도 고려를 좀 해 주시면",
+      "timestamp": 120,
+      "tags": [
+        "AI기본법",
+        "규제"
+      ]
+    },
+    {
+      "topic": "등기부 데이터 공개",
+      "speakerId": "president",
+      "summary": "토지·건물 등기부 등 공공데이터를 전면 공개해 AI로 부동산 통계를 확인할 수 있도록 할 것을 지시",
+      "quote": "일반 국민들한테는 다 공개를 해 가지고 부동산 관련 통계도 쉽게 인공지능으로 확인할 수 있게 이렇게 하는게 맞을 것 같아요.",
+      "timestamp": 133,
+      "tags": [
+        "공공데이터",
+        "데이터거버넌스"
+      ]
+    },
+    {
+      "topic": "AI 가상인물 광고 규제",
+      "speakerId": "ftc-chairman",
+      "summary": "AI 가상인물을 활용한 광고에서 소비자 오인을 방지하기 위해 가상인물 표시 광고 심사지침을 개정",
+      "quote": "AI 광고할 때 실제 인물이나 실제 경험 오인하는 경우들이 많이 생겨서 가상 인물 표시할 때 광고 심사 지침을 개정했습니다.",
+      "timestamp": 128,
+      "tags": [
+        "규제"
+      ]
+    }
+  ],
+  "tags": [
+    "강력범죄대응",
+    "초안전사회",
+    "안심순찰대",
+    "정신건강",
+    "행정입원",
+    "모두의AI",
+    "공공AI",
+    "정부24",
+    "데이터배당",
+    "등기부공개",
+    "재외공관",
+    "금리인상",
+    "예산안"
+  ],
+  "videoId": "I7E5iwMCsD4",
+  "videoUrl": "https://youtu.be/I7E5iwMCsD4",
+  "duration": 8047,
+  "thumbnail": "https://i.ytimg.com/vi/I7E5iwMCsD4/hqdefault.jpg",
+  "sources": [
+    {
+      "videoId": "KERFAA2Yxyg",
+      "title": "[#이재명 LIVE] 국민의 삶을 위협하는 모든 요소에 대비하겠습니다 | 제51회 국무회의",
+      "channelTitle": "이재명 (대통령실 공식)",
+      "url": "https://youtu.be/KERFAA2Yxyg"
+    }
+  ]
+}

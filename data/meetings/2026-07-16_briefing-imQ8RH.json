@@ -421,8 +421,15 @@
         "필수의료",
         "정신건강"
       ],
-      "status": "issued",
-      "followUps": []
+      "status": "reported",
+      "followUps": [
+        {
+          "meetingId": "2026-12-01-cabinet-I7E5iw",
+          "exchangeId": "ex-03",
+          "summary": "정신응급·중증정신질환 대응체계 필수의료 지원 대상 반영 방안 검토 및 행정입원 제도 미작동 원인 분석",
+          "inferred": true
+        }
+      ]
     },
     {
       "id": "dir-2026-07-16-05",

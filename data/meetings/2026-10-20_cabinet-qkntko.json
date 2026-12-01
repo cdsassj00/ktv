@@ -543,8 +543,15 @@
       "tags": [
         "치안"
       ],
-      "status": "issued",
-      "followUps": []
+      "status": "reported",
+      "followUps": [
+        {
+          "meetingId": "2026-12-01-cabinet-I7E5iw",
+          "exchangeId": "ex-01",
+          "summary": "관계성 범죄와 무차별 흉기 난동 등 반사회적 강력범죄에 대한 특단의 대책 논의 및 안심순찰대 신설 방안 검토",
+          "inferred": true
+        }
+      ]
     },
     {
       "id": "dir-2026-10-20-06",
@@ -557,8 +564,15 @@
       "tags": [
         "치안"
       ],
-      "status": "issued",
-      "followUps": []
+      "status": "reported",
+      "followUps": [
+        {
+          "meetingId": "2026-12-01-cabinet-I7E5iw",
+          "exchangeId": "ex-01",
+          "summary": "해킹, 불법 사금융, 보이스피싱, 마약 범죄 등 민생 치안 범죄에 무관용 원칙으로 엄정 대처 현황",
+          "inferred": true
+        }
+      ]
     },
     {
       "id": "dir-2026-10-20-07",

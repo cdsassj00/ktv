@@ -425,8 +425,15 @@
         "소버린AI",
         "국제협력"
       ],
-      "status": "issued",
-      "followUps": []
+      "status": "reported",
+      "followUps": [
+        {
+          "meetingId": "2026-12-01-cabinet-I7E5iw",
+          "exchangeId": "ex-04",
+          "summary": "미·중 양강에 종속되지 않는 수평적 AI 협력 네트워크 구축 및 독자 AI 모델 전략 추진 현황",
+          "inferred": true
+        }
+      ]
     },
     {
       "id": "dir-2026-07-16-S05",
