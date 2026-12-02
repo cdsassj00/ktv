@@ -389,8 +389,15 @@
         "외교",
         "순방후속조치"
       ],
-      "status": "issued",
-      "followUps": []
+      "status": "reported",
+      "followUps": [
+        {
+          "meetingId": "2026-12-02-briefing-M5671N",
+          "exchangeId": "ex-01",
+          "summary": "나이지리아 등 아프리카 지역의 K-이니셔티브 협의체 운영을 통한 문화체육 ODA 사업 발굴",
+          "inferred": true
+        }
+      ]
     },
     {
       "id": "dir-2026-07-14-02",

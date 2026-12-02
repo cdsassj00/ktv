@@ -332,8 +332,15 @@
         "K푸드",
         "수출"
       ],
-      "status": "issued",
-      "followUps": []
+      "status": "reported",
+      "followUps": [
+        {
+          "meetingId": "2026-12-02-briefing-M5671N",
+          "exchangeId": "ex-01",
+          "summary": "아프리카 ODA 사업에 한글·태권도 등 문화예술체육 지원을 포함하는 기획 추진",
+          "inferred": true
+        }
+      ]
     },
     {
       "id": "dir-2025-12-09-02",

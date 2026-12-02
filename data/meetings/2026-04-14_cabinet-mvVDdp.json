@@ -566,8 +566,15 @@
         "공급망",
         "외교"
       ],
-      "status": "issued",
-      "followUps": []
+      "status": "reported",
+      "followUps": [
+        {
+          "meetingId": "2026-12-02-briefing-M5671N",
+          "exchangeId": "ex-04",
+          "summary": "재외공관 중심의 외교부와 현지 기관 간 협업 강화 및 위험 지역 대사관 직원 격려·포상",
+          "inferred": true
+        }
+      ]
     },
     {
       "id": "dir-2026-04-14-09",
