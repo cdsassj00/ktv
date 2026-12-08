@@ -687,8 +687,15 @@
       "content": "촉법소년 연령 하향 문제를 오래 지연시키지 말고 신속히 결론 내어 입법할 것",
       "timestamp": 1480,
       "tags": [],
-      "status": "issued",
-      "followUps": []
+      "status": "reported",
+      "followUps": [
+        {
+          "meetingId": "2026-12-08-cabinet-1pei-f",
+          "exchangeId": "ex-02",
+          "summary": "촉법소년 연령 하향 문제를 신속히 결론 내어 입법 추진 중",
+          "inferred": true
+        }
+      ]
     },
     {
       "id": "dir-2026-08-25-08",

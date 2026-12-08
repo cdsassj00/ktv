@@ -426,8 +426,15 @@
         "촉법소년",
         "공론화"
       ],
-      "status": "issued",
-      "followUps": []
+      "status": "reported",
+      "followUps": [
+        {
+          "meetingId": "2026-12-08-cabinet-1pei-f",
+          "exchangeId": "ex-02",
+          "summary": "촉법소년 연령 하향을 13세까지 일괄 하향하기로 결정하고 2~3년 후 추가 검토하기로 함",
+          "inferred": true
+        }
+      ]
     },
     {
       "id": "dir-2026-07-14-04",
