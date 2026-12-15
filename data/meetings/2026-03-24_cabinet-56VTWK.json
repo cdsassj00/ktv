@@ -483,8 +483,15 @@
         "재생에너지",
         "농지활용"
       ],
-      "status": "issued",
-      "followUps": []
+      "status": "reported",
+      "followUps": [
+        {
+          "meetingId": "2026-12-15-cabinet-yGvi-K",
+          "exchangeId": "ex-02",
+          "summary": "저수지·비축농지 활용을 체계적·신속하게 추진할 것과 관련하여, 겨울철 이상강수 피해로 인한 내년 봄 농작물(양파, 마늘, 조사료, 벼보리 등) 영향에 대한 선제적 대책 마련 논의",
+          "inferred": true
+        }
+      ]
     },
     {
       "id": "dir-2026-03-24-09",

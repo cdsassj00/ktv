@@ -362,8 +362,15 @@
         "산불",
         "재난안전"
       ],
-      "status": "issued",
-      "followUps": []
+      "status": "reported",
+      "followUps": [
+        {
+          "meetingId": "2026-12-15-cabinet-yGvi-K",
+          "exchangeId": "ex-02",
+          "summary": "작년 대비 60% 급증한 산불 발생 원인 분석 및 화목보일러 등 원인 제거 방안 마련과 관련하여, 겨울철 이상기후(엘니뇨로 인한 집중호우·우박)에 대한 선제적 대비 및 내년 봄 농작물 피해 대책 논의",
+          "inferred": true
+        }
+      ]
     },
     {
       "id": "dir-2026-02-24-02",
