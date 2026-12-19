@@ -103,10 +103,33 @@ Vercel을 리포에 연결해 두면 커밋 → 자동 재배포로 사이트가
 - **요약 신뢰성** — 모든 요약·스레드·지시 항목에 타임스탬프가 있어 원문 영상으로 즉시 검증
   가능합니다. 화면에 "AI 생성 요약" 고지를 표시합니다.
 
+## 원격 MCP 서버 (국무회의 검색)
+
+LLM 클라이언트(Claude, Grok Bot 등)에서 URL 하나로 연결하는
+**Cloudflare Worker 원격 MCP**가 `mcp/`에 있습니다. Pages 사이트와 분리되어 기존 라우트에 영향이 없습니다.
+
+```bash
+npm run mcp:test      # 프로토콜·5개 툴 자동화 테스트
+npm run mcp:dev       # 로컬 http://localhost:8787/mcp
+npm run mcp:dry-run   # Worker 번들 드라이런
+npm run mcp:deploy    # wrangler deploy --config mcp/wrangler.toml
+```
+
+| 도구 | 역할 |
+|------|------|
+| `list_meetings` | 최신/기간/유형별 회의 목록 |
+| `search_meetings` | 키워드·부처·안건 발언 검색 |
+| `search_directives` | 지시사항·후속 이행 검색 |
+| `get_meeting_detail` | 회의 상세 조회 |
+| `search_by_speaker` | 발언자별 이력 검색 |
+
+연결: Streamable HTTP 엔드포인트 `https://opencabinet-mcp.<account>.workers.dev/mcp`  
+자세한 내용은 [mcp/README.md](./mcp/README.md).
+
 ## 기술 스택
 
 Next.js 15 (App Router, SSG) · Tailwind CSS 4 · TypeScript ·
-YouTube Data API v3 · Claude API · GitHub Actions · Vercel
+YouTube Data API v3 · Claude API · GitHub Actions · Vercel · Cloudflare Workers (MCP)
 
 DB 없이 `data/*.json`을 git으로 버전 관리하는 저비용 구조입니다. 회의 수가 연 수백 건 수준이라
 정적 생성으로 충분하며, 검색·알림이 필요해지면 Supabase 이관을 검토합니다 (PLAN.md §3).
