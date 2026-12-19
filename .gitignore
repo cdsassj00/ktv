@@ -1,6 +1,9 @@
 # dependencies
 /node_modules
 
+# Cloudflare Wrangler local state
+**/.wrangler/
+
 # next.js
 /.next/
 /out/
