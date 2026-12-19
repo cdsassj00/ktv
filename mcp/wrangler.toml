@@ -1,0 +1,12 @@
+# 열린국무회의 원격 MCP 서버 (Streamable HTTP)
+# 기존 Cloudflare Pages 사이트(opencabinet)와 분리된 Worker — 사이트 라우트에 영향 없음.
+name = "opencabinet-mcp"
+main = "src/index.ts"
+compatibility_date = "2026-07-01"
+compatibility_flags = ["nodejs_compat"]
+
+[observability]
+enabled = true
+
+[observability.traces]
+enabled = true
