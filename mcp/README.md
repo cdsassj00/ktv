@@ -46,7 +46,17 @@ npm run mcp:deploy
 # 동일: wrangler deploy --config mcp/wrangler.toml
 ```
 
-회의 JSON이 갱신되면 `npm run mcp:corpus` 후 재배포하세요.
+### 자동 재배포 (GitHub Actions)
+
+`.github/workflows/deploy.yml`의 **Cloudflare Workers (MCP)** 잡이 아래일 때
+`npm run mcp:corpus` → `wrangler deploy --config mcp/wrangler.toml`을 실행합니다.
+
+- `main` push (회의 데이터·MCP 코드 반영)
+- `collect.yml`(회의 수집·요약 파이프라인) 성공 후 `workflow_run` — `GITHUB_TOKEN` push가 후속 워크플로를 못 띄우는 깃허브 정책 우회
+- Actions 탭에서 **Cloudflare 배포** 수동 실행 (`workflow_dispatch`)
+
+Pages 배포 잡과 **병렬·독립**이라 한쪽 실패가 다른 쪽을 막지 않습니다.
+시크릿 `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`가 필요합니다.
 
 ## 클라이언트 연결
 
