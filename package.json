@@ -14,7 +14,12 @@
     "reconcile": "tsx scripts/reconcile-sources.ts",
     "upload:r2": "tsx scripts/upload-r2.ts",
     "pipeline": "tsx scripts/pipeline.ts",
-    "check:rules": "tsx scripts/check-pipeline-rules.ts"
+    "check:rules": "tsx scripts/check-pipeline-rules.ts",
+    "mcp:corpus": "tsx scripts/build-mcp-corpus.ts",
+    "mcp:test": "npm run mcp:corpus && tsx mcp/test/mcp.test.ts",
+    "mcp:dev": "npm run mcp:corpus && wrangler dev --config mcp/wrangler.toml",
+    "mcp:dry-run": "npm run mcp:corpus && wrangler deploy --dry-run --config mcp/wrangler.toml",
+    "mcp:deploy": "npm run mcp:corpus && wrangler deploy --config mcp/wrangler.toml"
   },
   "dependencies": {
     "fuse.js": "^7.5.0",
@@ -25,6 +30,7 @@
   },
   "devDependencies": {
     "@anthropic-ai/sdk": "^0.57.0",
+    "@cloudflare/workers-types": "^4.20251213.0",
     "@tailwindcss/postcss": "^4.1.0",
     "@types/node": "^22.0.0",
     "@types/react": "^19.0.0",
@@ -32,6 +38,7 @@
     "postcss": "^8.5.0",
     "tailwindcss": "^4.1.0",
     "tsx": "^4.19.0",
-    "typescript": "^5.8.0"
+    "typescript": "^5.8.0",
+    "wrangler": "^4.50.0"
   }
 }
