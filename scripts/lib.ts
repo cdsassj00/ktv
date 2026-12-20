@@ -203,10 +203,25 @@ export function existingMeetingKeys(): Set<string> {
  */
 export function looksLikeFullCabinet(title: string): boolean {
   if (!/국무회의/.test(title)) return false;
-  if (!/제\s*\d+\s*회/.test(title)) return false;
   if (!/풀영상|풀버전|전체\s*영상/.test(title)) return false;
   if (/모아보기|모음|하이라이트|다이제스트|예고|쇼츠|shorts/i.test(title)) return false;
   return true;
+}
+
+/**
+ * 본편인데 제목에 회차 번호가 없는가?
+ *
+ * 2026-11-17 제49회가 이 경우였다 — "한성숙 총리, AI 악용 부정행위는 사회악으로
+ * 규정하고 … 국무회의 풀버전 #명벤져스" (21분 50초 본편). 번호가 없다는 이유로
+ * 버려졌고, 곧 제50회가 들어오며 탐색 범위 밖으로 밀려나 한 달 넘게 비어 있었다.
+ *
+ * 번호를 추측해 붙이지는 않는다. 자막에서 회차를 뽑아 보면 기존 회의 20건 중
+ * 16건만 일치하고 오인식도 있어(제44회 자막에서 43이 잡힌다) 믿을 수 없다.
+ * 대신 회의 자체는 수집하고, 회차는 '미상'으로 두어 점검이 경고하게 한다 —
+ * 번호를 모르는 것보다 회의를 통째로 놓치는 쪽이 훨씬 나쁘다.
+ */
+export function isUnnumberedFullCabinet(title: string): boolean {
+  return looksLikeFullCabinet(title) && !/제\s*\d+\s*회/.test(title);
 }
 
 /**
@@ -228,7 +243,7 @@ export function looksLikeClip(title: string): boolean {
 export function classifyTitle(title: string): QueueItem["type"] | null {
   if (looksLikeClip(title)) return null; // 예능·클립·쇼츠 제외
   // 국무회의 본편은 "제NN회"가 반드시 붙는다(클립엔 없음)
-  if (/국무회의/.test(title) && /제\s*\d+\s*회/.test(title)) return "cabinet";
+  if (/국무회의/.test(title) && (/제\s*\d+\s*회/.test(title) || looksLikeFullCabinet(title))) return "cabinet";
   if (/업무보고/.test(title)) return "briefing";
   if (/수석.?보좌관|비상경제/.test(title)) return "other";
   return null;
