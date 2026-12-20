@@ -152,6 +152,32 @@ export function latestCabinetNumber(): { year: number; number: number } {
   return { year, number: byYear.get(year) ?? 0 };
 }
 
+/**
+ * 보유한 회차 사이에 비어 있는 번호 (현재 시리즈 = 가장 최근 연도 기준).
+ *
+ * 회차검색은 '보유 최신 + 1'부터 위로만 올라가므로, 이미 지나간 빈 회차는
+ * 영원히 다시 찾지 않는다. 실제로 제49회(2026-11-17)가 한 달 넘게 빈 채로
+ * 남아 있었다 — KTV 업로드 제목에 회차 번호가 없어 분류 필터를 통과하지
+ * 못했고, 그 뒤 제50회가 들어오면서 탐색 범위 밖으로 밀려났기 때문이다.
+ */
+export function missingCabinetRounds(): { year: number; numbers: number[] } {
+  if (!fs.existsSync(MEETINGS_DIR)) return { year: 0, numbers: [] };
+  const latest = latestCabinetNumber();
+  if (latest.number === 0) return { year: 0, numbers: [] };
+  const held = new Set<number>();
+  for (const f of fs.readdirSync(MEETINGS_DIR)) {
+    if (!f.endsWith(".json")) continue;
+    const m = readJson<{ type?: string; title?: string; date?: string }>(path.join(MEETINGS_DIR, f), {});
+    if (m.type !== "cabinet" || !m.title || !m.date) continue;
+    if (Number(m.date.slice(0, 4)) !== latest.year) continue;
+    const num = m.title.match(/제\s*(\d+)\s*회/);
+    if (num) held.add(Number(num[1]));
+  }
+  const numbers: number[] = [];
+  for (let n = Math.min(...held); n < latest.number; n++) if (!held.has(n)) numbers.push(n);
+  return { year: latest.year, numbers };
+}
+
 /** data/meetings에 이미 저장된 회의 내용키 집합 (수정본 중복 방지용) */
 export function existingMeetingKeys(): Set<string> {
   if (!fs.existsSync(MEETINGS_DIR)) return new Set();
