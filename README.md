@@ -67,6 +67,10 @@ OpenRouter를 쓰면 한 키로 Claude·GPT·Gemini 등 모델을 자유롭게 �
 `.github/workflows/collect.yml` — 화요일(국무회의 당일) 오후 KST 집중 폴링 + 매일 1회 수집 후
 `data/meetings/*.json`을 커밋합니다.
 
+`.github/workflows/deploy.yml` — `main` push · 수집 파이프라인 성공(`workflow_run`) · 수동 실행 시
+Cloudflare **Pages**(사이트)와 **Workers MCP**(`opencabinet-mcp`)를 병렬 재배포합니다.
+MCP 잡은 배포 직전 `npm run mcp:corpus`로 최신 회의 데이터를 번들합니다.
+
 ### Secrets 등록 위치 (처음이라면)
 
 1. GitHub에서 리포 페이지 열기 → 상단 **Settings** 탭
@@ -124,7 +128,7 @@ npm run mcp:deploy    # wrangler deploy --config mcp/wrangler.toml
 | `search_by_speaker` | 발언자별 이력 검색 |
 
 연결: Streamable HTTP 엔드포인트 `https://opencabinet-mcp.<account>.workers.dev/mcp`  
-자세한 내용은 [mcp/README.md](./mcp/README.md).
+새 회의 수집·`main` 반영 시 Actions가 Worker를 자동 재배포합니다. 자세한 내용은 [mcp/README.md](./mcp/README.md).
 
 ## 기술 스택
 

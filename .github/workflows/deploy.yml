@@ -1,4 +1,4 @@
-name: Cloudflare Pages 배포
+name: Cloudflare 배포
 
 on:
   push:
@@ -19,7 +19,10 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  deploy:
+  # Pages 사이트와 MCP Worker는 서로 needs 없이 병렬 실행한다.
+  # 한쪽 실패가 다른 쪽 재배포를 막지 않도록 잡만 분리한다.
+  deploy-pages:
+    name: Cloudflare Pages
     runs-on: ubuntu-latest
     # push·수동 실행은 항상 배포. workflow_run 은 수집이 main 에서 성공했을 때만.
     if: >-
@@ -50,3 +53,31 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: npx wrangler pages deploy out --project-name=opencabinet
+
+  deploy-mcp:
+    name: Cloudflare Workers (MCP)
+    runs-on: ubuntu-latest
+    # Pages와 동일 트리거. 최신 data/meetings 로 코퍼스를 다시 만든 뒤 Worker 재배포.
+    if: >-
+      github.event_name != 'workflow_run' ||
+      (github.event.workflow_run.conclusion == 'success' &&
+       github.event.workflow_run.head_branch == 'main')
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      # 커밋된 corpus.json 이 있어도, 배포 직전에 data/meetings 기준으로 재생성한다.
+      - name: MCP 코퍼스 생성
+        run: npm run mcp:corpus
+
+      - name: Cloudflare Workers 배포 (opencabinet-mcp)
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: npx wrangler deploy --config mcp/wrangler.toml
