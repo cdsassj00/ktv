@@ -686,8 +686,15 @@
       "tags": [
         "규제"
       ],
-      "status": "issued",
-      "followUps": []
+      "status": "reported",
+      "followUps": [
+        {
+          "meetingId": "2026-11-17-cabinet-HCt5K7",
+          "exchangeId": "ex-01",
+          "summary": "2027학년도 수능 부정행위 방지를 위해 스마트 안경 등 첨단기기를 이용한 부정행위 차단, 감독관 추가 배치, 의심 사례 추적·엄정 대응 등 구체적 대응 방안 보고",
+          "inferred": true
+        }
+      ]
     },
     {
       "id": "dir-2026-10-20-15",

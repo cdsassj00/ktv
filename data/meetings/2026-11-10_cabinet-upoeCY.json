@@ -1052,8 +1052,15 @@
         "교육",
         "공정성"
       ],
-      "status": "issued",
-      "followUps": []
+      "status": "reported",
+      "followUps": [
+        {
+          "meetingId": "2026-11-17-cabinet-HCt5K7",
+          "exchangeId": "ex-01",
+          "summary": "AI 악용 수능 부정행위 차단을 위해 스마트 기기 휴대 원천 차단, 감독 강화, 의심 사례에 대한 시험 무효·응시자격 박탈·고발 등 엄정 대응 체계 구축",
+          "inferred": true
+        }
+      ]
     },
     {
       "id": "dir-2026-11-10-12",
