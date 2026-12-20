@@ -33,6 +33,7 @@ import {
   existingMeetingKeys,
   existingVideoIds,
   latestCabinetNumber,
+  missingCabinetRounds,
   log,
   looksLikeClip,
   MEETINGS_DIR,
@@ -103,7 +104,21 @@ async function searchChannelMeetings(
   publishedAfterISO: string
 ): Promise<Candidate[]> {
   const queries: { q: string; want: QueueItem["type"]; ok: (t: string) => boolean }[] = [
-    { q: "국무회의", want: "cabinet", ok: (t) => !looksLikeClip(t) && /국무회의/.test(t) && /제\s*\d+\s*회/.test(t) },
+    {
+      q: "국무회의",
+      want: "cabinet",
+      ok: (t) => {
+        if (!/국무회의/.test(t)) return false;
+        if (!/제\s*\d+\s*회/.test(t)) {
+          // 회차 번호가 없으면 몇 회인지 단정할 수 없어 자동 수집하지 않는다.
+          // 다만 '풀버전/풀영상'은 본편 신호이므로 로그에 남겨 사람이 보게 한다 —
+          // 제49회가 바로 이 경로로 조용히 사라졌다.
+          if (/풀영상|풀버전|전체\s*영상/.test(t)) log(`회차 번호 없는 본편 후보 — 수동 확인 필요: ${t}`);
+          return false;
+        }
+        return !looksLikeClip(t);
+      },
+    },
     { q: "업무보고", want: "briefing", ok: (t) => !looksLikeClip(t) && /업무보고/.test(t) },
   ];
   const out: Candidate[] = [];
@@ -155,11 +170,14 @@ async function probeCabinetByNumber(
   highest: number,
   expectYear: number,
   aheadMax: number,
-  stopAfterMisses: number
+  stopAfterMisses: number,
+  /** 지정하면 '보유 최신 +1부터 위로' 대신 이 번호들만 조회한다(빠진 회차 메우기). */
+  onlyNumbers?: number[]
 ): Promise<Candidate[]> {
   const out: Candidate[] = [];
   let misses = 0;
-  for (let n = highest + 1; n <= highest + aheadMax; n++) {
+  const targets = onlyNumbers ?? Array.from({ length: aheadMax }, (_, i) => highest + 1 + i);
+  for (const n of targets) {
     const numRe = new RegExp(`제\\s*${n}\\s*회`);
     let hit = false;
     try {
@@ -200,7 +218,7 @@ async function probeCabinetByNumber(
     if (hit) {
       misses = 0;
       log(`회차검색 — 제${n}회 국무회의 발견`);
-    } else if (++misses >= stopAfterMisses) {
+    } else if (!onlyNumbers && ++misses >= stopAfterMisses) {
       log(`회차검색 — 제${n}회부터 ${misses}연속 없음 → 아직 미공개로 보고 중단`);
       break;
     }
@@ -342,6 +360,28 @@ export async function fetchVideos(): Promise<QueueItem[]> {
         `회차 콕집기 후 신규 후보 총 ${candidates.length}건 ` +
           `(보유 최신 ${latest.year}년 제${latest.number}회 기준)`
       );
+
+      // 보유 회차 사이의 빈 번호도 메운다. 위로만 올라가는 탐색은 지나간 공백을
+      // 영영 다시 보지 않아 제49회가 한 달 넘게 비어 있었다.
+      //
+      // 다만 전부 다 훑지는 않는다. 공백에는 (a) 아직 안 잡힌 최근 회의와
+      // (b) KTV가 끝내 올리지 않았거나 일부러 지운 옛 회차(제32·33회처럼
+      // '작년 것·중복'으로 삭제한 건)가 섞여 있다. (b)를 매 실행 다시 조회하면
+      // 검색 1건당 100유닛인 쿼터만 깎인다. 그래서 최근 구간의 공백 몇 개만 본다.
+      const gaps = missingCabinetRounds();
+      if (gaps.numbers.length > 0) {
+        const windowSize = Number(process.env.CABINET_GAP_WINDOW ?? 12);
+        const maxProbe = Number(process.env.CABINET_GAP_PROBE ?? 3);
+        const recent = gaps.numbers.filter((n) => n > latest.number - windowSize).slice(-maxProbe);
+        log(
+          `빠진 회차 ${gaps.year}년 제${gaps.numbers.join("·")}회` +
+            (recent.length ? ` — 최근 구간 제${recent.join("·")}회만 재탐색` : " — 최근 구간에 없어 재탐색 생략")
+        );
+        if (recent.length) {
+          for (const c of await probeCabinetByNumber(channelId, 0, gaps.year, 0, 0, recent)) add(c);
+          log(`빠진 회차 메우기 후 후보 총 ${candidates.length}건`);
+        }
+      }
     }
   }
 

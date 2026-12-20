@@ -8,7 +8,16 @@
  */
 import fs from "node:fs";
 import path from "node:path";
-import { classifyTitle, DATA_DIR, log, looksLikeClip, MEETINGS_DIR, readJson, verifyCabinetVideo } from "./lib";
+import {
+  classifyTitle,
+  DATA_DIR,
+  log,
+  looksLikeClip,
+  MEETINGS_DIR,
+  missingCabinetRounds,
+  readJson,
+  verifyCabinetVideo,
+} from "./lib";
 
 /** 국무회의 본편으로 채택되어야 하는 실제 제목 */
 const ACCEPT = [
@@ -134,6 +143,15 @@ for (const file of fs.readdirSync(MEETINGS_DIR)) {
       failed++;
     }
   }
+}
+
+// ── 회차 공백 ──────────────────────────────────────────────────
+// 빠진 회차는 조용히 남는다. 수집은 성공으로 끝나고 사이트도 멀쩡해 보이므로
+// 누가 세어 보기 전까지 모른다(제49회가 한 달 넘게 그랬다). 점검에서 세어 둔다.
+const gaps = missingCabinetRounds();
+if (gaps.numbers.length > 0) {
+  log(`${mark} ${gaps.year}년 국무회의 회차 공백 ${gaps.numbers.length}건: 제${gaps.numbers.join("·")}회`);
+  failed++;
 }
 
 if (failed) {
