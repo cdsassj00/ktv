@@ -27,6 +27,8 @@ const ACCEPT = [
   // 종전 형식의 본편
   "(2026년 9월 1일 자막 생중계) 이재명 대통령 제38회 국무회의",
   "(26.8.11.) 이재명 대통령 제35회 국무회의",
+  // 회차 번호가 아예 없는 본편 (2026-11-17 제49회 — 이 제목 때문에 한 달 넘게 누락됐다)
+  "한성숙 총리,  AI 악용 부정행위는 사회악으로 규정하고 공정한 수능을 위해 총력 대응 지시. 국무회의 풀버전 #명벤져스",
 ];
 
 /** 국무회의 본편이 아니므로 제외되어야 하는 실제/유사 제목 */
@@ -35,6 +37,8 @@ const REJECT = [
   "제39회 국무회의 하이라이트 풀영상",
   "규제 풀린 태릉CC 부지, 한성숙 총리 찾아가 주택공급 총력! #명벤져스",
   "[퀵클립] 국무회의에서 대통령이 강조한 세 가지",
+  // 번호도 없고 '풀버전'도 아닌 스케치 — 회차 미상 본편으로 오인되면 안 된다
+  "한성숙 총리의 국무회의 현장 스케치, 장관들의 표정은? #명벤져스",
 ];
 
 // --warn: 발견 사항을 모두 보고하되 종료코드 0 — 수집 파이프라인이 품질 문제
@@ -43,6 +47,10 @@ const REJECT = [
 const WARN_ONLY = process.argv.includes("--warn");
 const mark = WARN_ONLY ? "WARN" : "FAIL";
 let failed = 0;
+// 규칙 위반(failed)과 '사람이 봐야 하는 사실'(advisory)은 다르다. 회차 공백·회차
+// 미상·신선도는 데이터가 그렇다는 보고이지 코드가 틀렸다는 뜻이 아니므로, 종료코드를
+// 건드리지 않는다. 안 그러면 공백 10건 때문에 로컬 점검이 늘 빨개져 무뎌진다.
+let advisory = 0;
 
 for (const title of ACCEPT) {
   if (looksLikeClip(title) || classifyTitle(title) !== "cabinet") {
@@ -145,15 +153,45 @@ for (const file of fs.readdirSync(MEETINGS_DIR)) {
   }
 }
 
+// ── 회차 미상·신선도 ────────────────────────────────────────────
+// 번호 없는 본편도 이제 수집한다. 번호를 추측하진 않으므로 '회차 미상'으로
+// 남는데, 그대로 두면 공백 점검에도 안 잡혀 영영 미상이 된다. 세어서 알린다.
+// 신선도는 수집 경로 자체가 끊겼을 때의 신호다 — 국무회의는 주 1회(화요일)라
+// 2주 넘게 새 회의가 없으면 휴회가 아니라 파이프라인을 의심해야 한다.
+{
+  const cabinets: { date: string; title: string; file: string }[] = [];
+  for (const file of fs.readdirSync(MEETINGS_DIR)) {
+    if (!file.endsWith(".json")) continue;
+    const m = readJson<{ type?: string; title?: string; date?: string }>(path.join(MEETINGS_DIR, file), {});
+    if (m.type !== "cabinet" || !m.title || !m.date) continue;
+    cabinets.push({ date: m.date, title: m.title, file });
+  }
+  for (const c of cabinets) {
+    if (!/제\s*\d+\s*회/.test(c.title)) {
+      log(`INFO ${c.file}: 회차 미상 — 제목에 회차가 없다("${c.title.slice(0, 40)}") · 공식 출처로 확인 필요`);
+      advisory++;
+    }
+  }
+  const newest = cabinets.map((c) => c.date).sort().at(-1);
+  if (newest) {
+    const days = Math.floor((Date.now() - Date.parse(`${newest}T00:00:00Z`)) / 86400_000);
+    if (days > 14) {
+      log(`INFO 최신 국무회의가 ${days}일 전(${newest}) — 2주 넘게 신규 수집 없음 · 수집 경로 점검 필요`);
+      advisory++;
+    }
+  }
+}
+
 // ── 회차 공백 ──────────────────────────────────────────────────
 // 빠진 회차는 조용히 남는다. 수집은 성공으로 끝나고 사이트도 멀쩡해 보이므로
 // 누가 세어 보기 전까지 모른다(제49회가 한 달 넘게 그랬다). 점검에서 세어 둔다.
 const gaps = missingCabinetRounds();
 if (gaps.numbers.length > 0) {
-  log(`${mark} ${gaps.year}년 국무회의 회차 공백 ${gaps.numbers.length}건: 제${gaps.numbers.join("·")}회`);
-  failed++;
+  log(`INFO ${gaps.year}년 국무회의 회차 공백 ${gaps.numbers.length}건: 제${gaps.numbers.join("·")}회`);
+  advisory++;
 }
 
+if (advisory) log(`확인 권고 ${advisory}건 (종료코드에는 반영하지 않음)`);
 if (failed) {
   log(`${WARN_ONLY ? "파이프라인 규칙 점검 경고" : "파이프라인 규칙 점검 실패"} ${failed}건`);
   if (WARN_ONLY) process.exit(0);

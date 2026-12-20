@@ -32,6 +32,7 @@ import {
   DATA_DIR,
   existingMeetingKeys,
   existingVideoIds,
+  isUnnumberedFullCabinet,
   latestCabinetNumber,
   missingCabinetRounds,
   log,
@@ -65,6 +66,8 @@ type Candidate = {
   publishedAt: string;
   type: QueueItem["type"];
   channelTitle?: string;
+  /** 제목에 회차 번호가 없는 본편 — 길이 기준을 더 높게 잡고 나중에 경고로 남긴다 */
+  unnumbered?: boolean;
 };
 
 /** 재생목록의 모든 항목을 페이지네이션으로 순회 */
@@ -109,14 +112,15 @@ async function searchChannelMeetings(
       want: "cabinet",
       ok: (t) => {
         if (!/국무회의/.test(t)) return false;
-        if (!/제\s*\d+\s*회/.test(t)) {
-          // 회차 번호가 없으면 몇 회인지 단정할 수 없어 자동 수집하지 않는다.
-          // 다만 '풀버전/풀영상'은 본편 신호이므로 로그에 남겨 사람이 보게 한다 —
-          // 제49회가 바로 이 경로로 조용히 사라졌다.
-          if (/풀영상|풀버전|전체\s*영상/.test(t)) log(`회차 번호 없는 본편 후보 — 수동 확인 필요: ${t}`);
-          return false;
+        // 회차 번호가 있으면 종전대로. 없더라도 '풀영상/풀버전'이면 본편으로 본다 —
+        // 제49회가 번호 없는 본편이라는 이유만으로 통째로 누락됐다. 번호는 추측하지
+        // 않고 '미상'으로 두며, 길이 기준(아래 5단계)을 더 높게 적용한다.
+        if (/제\s*\d+\s*회/.test(t)) return !looksLikeClip(t);
+        if (isUnnumberedFullCabinet(t)) {
+          log(`회차 번호 없는 본편 후보 — 수집 대상으로 채택(회차 미상): ${t}`);
+          return true;
         }
-        return !looksLikeClip(t);
+        return false;
       },
     },
     { q: "업무보고", want: "briefing", ok: (t) => !looksLikeClip(t) && /업무보고/.test(t) },
@@ -145,8 +149,15 @@ async function searchChannelMeetings(
       for (const it of res.items ?? []) {
         const videoId = it.id.videoId;
         if (!videoId) continue;
-        if (!ok(it.snippet.title)) continue;
-        out.push({ videoId, title: it.snippet.title, publishedAt: it.snippet.publishedAt, type: want });
+        const title = it.snippet.title;
+        if (!ok(title)) continue;
+        out.push({
+          videoId,
+          title,
+          publishedAt: it.snippet.publishedAt,
+          type: want,
+          ...(isUnnumberedFullCabinet(title) ? { unnumbered: true } : {}),
+        });
       }
       log(`검색("${q}") — 회의성 후보 ${out.filter((c) => c.type === want).length}건`);
     } catch (e) {
@@ -326,7 +337,7 @@ export async function fetchVideos(): Promise<QueueItem[]> {
   // 1) 공식 국무회의 재생목록 전체 — 전부 cabinet으로 분류(클립성 제외)
   for (const item of await listPlaylist(playlistId, maxPages)) {
     if (looksLikeClip(item.title)) continue;
-    add({ ...item, type: "cabinet" });
+    add({ ...item, type: "cabinet", ...(isUnnumberedFullCabinet(item.title) ? { unnumbered: true } : {}) });
   }
   log(`재생목록(${playlistId})에서 신규 ${candidates.length}건`);
 
@@ -343,7 +354,7 @@ export async function fetchVideos(): Promise<QueueItem[]> {
     for (const item of await listPlaylist(uploads, 3)) {
       const type = classifyTitle(item.title);
       if (!type || type === "other") continue;
-      add({ ...item, type });
+      add({ ...item, type, ...(isUnnumberedFullCabinet(item.title) ? { unnumbered: true } : {}) });
     }
   }
   log(`업로드 포함 후보 총 ${candidates.length}건`);
@@ -475,8 +486,11 @@ export async function fetchVideos(): Promise<QueueItem[]> {
         log(`라이브 진행 중 — 건너뜀: ${c.title}`);
         continue;
       }
-      if (duration < 300) {
-        log(`5분 미만(예고편 추정) — 건너뜀: ${c.title}`);
+      const minDuration = c.unnumbered ? 900 : 300;
+      if (duration < minDuration) {
+        log(
+          `${Math.round(minDuration / 60)}분 미만(${c.unnumbered ? "회차 미상 본편 기준" : "예고편 추정"}) — 건너뜀: ${c.title}`
+        );
         continue;
       }
       const key = meetingKey(c.type, c.title, c.publishedAt.slice(0, 10));
