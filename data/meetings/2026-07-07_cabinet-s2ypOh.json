@@ -234,8 +234,15 @@
         "민생경제",
         "소비진작"
       ],
-      "status": "issued",
-      "followUps": []
+      "status": "reported",
+      "followUps": [
+        {
+          "meetingId": "2026-12-22-cabinet-IorPQ-",
+          "exchangeId": "ex-01",
+          "summary": "민생경제 회복을 위해 하반기 적극적인 소비진작 대책을 마련해 챙길 것 - 올해 3% 후반 성장과 내년 경제 전망 관련 논의",
+          "inferred": true
+        }
+      ]
     },
     {
       "id": "dir-2026-07-07-05",

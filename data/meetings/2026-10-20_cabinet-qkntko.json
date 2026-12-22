@@ -628,8 +628,15 @@
       "tags": [
         "산업안전"
       ],
-      "status": "issued",
-      "followUps": []
+      "status": "reported",
+      "followUps": [
+        {
+          "meetingId": "2026-12-22-cabinet-IorPQ-",
+          "exchangeId": "ex-05",
+          "summary": "산재 예방에 기여한 근로감독관들에게 포상과 격려를 제공할 것 - 공공기관 364일 계약 근절 등 고용 관행 개선 지시",
+          "inferred": true
+        }
+      ]
     },
     {
       "id": "dir-2026-10-20-11",

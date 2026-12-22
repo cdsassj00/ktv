@@ -457,8 +457,15 @@
         "물가",
         "매점매석"
       ],
-      "status": "issued",
-      "followUps": []
+      "status": "reported",
+      "followUps": [
+        {
+          "meetingId": "2026-12-22-cabinet-IorPQ-",
+          "exchangeId": "ex-14",
+          "summary": "매점매석 물품은 법정 몰수 대상인 만큼 수사기관과 합동으로 초기에 선제적 압수·몰수하고, 압수물품의 조기 매각이 가능하도록 필요한 법 개정을 검토하며 억울한 피해의 보전 규정도 함께 마련할 것 - 민생범죄 대응 성과 보고에서 범죄수익 환수율 제고 지시",
+          "inferred": true
+        }
+      ]
     },
     {
       "id": "dir-2026-07-21-05",

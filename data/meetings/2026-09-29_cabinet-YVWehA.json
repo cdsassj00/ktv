@@ -1238,8 +1238,15 @@
       "tags": [
         "외교"
       ],
-      "status": "issued",
-      "followUps": []
+      "status": "reported",
+      "followUps": [
+        {
+          "meetingId": "2026-12-22-cabinet-IorPQ-",
+          "exchangeId": "ex-02",
+          "summary": "UN총회·멕시코 순방 성과가 국익 실질 증진으로 이어지도록 후속 조치에 만전을 기할 것 - 외교 성과 후속 조치 논의",
+          "inferred": true
+        }
+      ]
     },
     {
       "id": "dir-2026-09-29-02",

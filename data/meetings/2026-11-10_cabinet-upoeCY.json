@@ -913,8 +913,15 @@
       "tags": [
         "금융"
       ],
-      "status": "issued",
-      "followUps": []
+      "status": "reported",
+      "followUps": [
+        {
+          "meetingId": "2026-12-22-cabinet-IorPQ-",
+          "exchangeId": "ex-01",
+          "summary": "금융시장 동요 방지를 위한 모니터링 강화 및 신속 대응체계 구축 - 양극화 완화와 금융안정 관련 논의",
+          "inferred": true
+        }
+      ]
     },
     {
       "id": "dir-2026-11-10-03",

@@ -1025,8 +1025,15 @@
         "주택공급",
         "내수활성화"
       ],
-      "status": "issued",
-      "followUps": []
+      "status": "reported",
+      "followUps": [
+        {
+          "meetingId": "2026-12-22-cabinet-IorPQ-",
+          "exchangeId": "ex-08",
+          "summary": "수도권 주택 공급절벽 해소를 위해 총리 주관으로 인허가·착공 공급에 총력을 다할 것 - 주택 공급 물량 및 전월세 공실 활용 방안 논의",
+          "inferred": true
+        }
+      ]
     },
     {
       "id": "dir-2026-09-01-18",

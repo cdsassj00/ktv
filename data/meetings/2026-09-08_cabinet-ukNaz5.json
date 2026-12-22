@@ -369,8 +369,15 @@
       "content": "대통령 순방 성과가 국민과 기업에게 잘 전달되고 확산되도록 밀도 있게 관리하라",
       "timestamp": 193,
       "tags": [],
-      "status": "issued",
-      "followUps": []
+      "status": "reported",
+      "followUps": [
+        {
+          "meetingId": "2026-12-22-cabinet-IorPQ-",
+          "exchangeId": "ex-02",
+          "summary": "대통령 순방 성과가 국민과 기업에게 잘 전달되고 확산되도록 밀도 있게 관리하라 - G20, 한미 정상회담, 페루 방문 성과 보고",
+          "inferred": true
+        }
+      ]
     },
     {
       "id": "dir-2026-09-08-06",
@@ -384,8 +391,15 @@
         "인재양성",
         "AI인프라"
       ],
-      "status": "issued",
-      "followUps": []
+      "status": "reported",
+      "followUps": [
+        {
+          "meetingId": "2026-12-22-cabinet-IorPQ-",
+          "exchangeId": "ex-05",
+          "summary": "공무원이 AI를 개발·적용하고 성과를 공유하는 체계 및 보상 체계 구축에 속도를 내라 - 산업 AI전환과 인재양성 논의에서 AI 활용 역량 강조",
+          "inferred": true
+        }
+      ]
     },
     {
       "id": "dir-2026-09-08-07",
